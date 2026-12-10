@@ -1,0 +1,9 @@
+id,name,model_id,group_id/id,operation,domain
+access_elaf_dash_board_user,Dashboard: own boards,elaf.dash.board,elaf_dashboard_studio_lite.group_dash_user,crud,"[('owner_id', '=', user.id)]"
+access_elaf_dash_board_manager,Dashboard: managers see all boards,elaf.dash.board,elaf_dashboard_studio_lite.group_dash_manager,crud,
+rule_dash_board_company,Dashboard: multi-company,elaf.dash.board,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+access_elaf_dash_item_user,Dashboard item: items of own boards,elaf.dash.item,elaf_dashboard_studio_lite.group_dash_user,crud,"[('board_id.owner_id', '=', user.id)]"
+access_elaf_dash_item_manager,Dashboard item: managers see all items,elaf.dash.item,elaf_dashboard_studio_lite.group_dash_manager,crud,
+rule_dash_item_company,Dashboard item: multi-company,elaf.dash.item,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+access_ir_model_elaf_dash_user,ir.model read for dashboard users,ir.model,elaf_dashboard_studio_lite.group_dash_user,r,
+access_ir_model_fields_elaf_dash_user,ir.model.fields read for dashboard users,ir.model.fields,elaf_dashboard_studio_lite.group_dash_user,r,

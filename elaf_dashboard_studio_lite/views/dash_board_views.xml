@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="elaf_dash_board_view_list" model="ir.ui.view">
+        <field name="name">elaf.dash.board.list</field>
+        <field name="model">elaf.dash.board</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="owner_id" widget="many2one_avatar_user"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+                <field name="default_period"/>
+                <field name="item_count"/>
+                <button name="action_open" type="object" string="Open" icon="view_module" class="btn-link"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="elaf_dash_board_view_form" model="ir.ui.view">
+        <field name="name">elaf.dash.board.form</field>
+        <field name="model">elaf.dash.board</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_open" type="object" string="Open dashboard" class="btn-primary"/>
+                </header>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Sales overview"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="owner_id" widget="many2one_avatar_user"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="palette"/>
+                        </group>
+                        <group>
+                            <field name="default_period"/>
+                            <field name="default_date_from" invisible="default_period != 'custom'"/>
+                            <field name="default_date_to" invisible="default_period != 'custom'"/>
+                        </group>
+                    </group>
+                    <field name="description" placeholder="What this dashboard is for..."/>
+                    <notebook>
+                        <page string="Items" name="items">
+                            <field name="item_ids">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="item_type"/>
+                                    <field name="model_id"/>
+                                    <field name="aggregation"/>
+                                    <field name="measure_field_id"/>
+                                    <field name="groupby_field_id"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="elaf_dash_board_view_search" model="ir.ui.view">
+        <field name="name">elaf.dash.board.search</field>
+        <field name="model">elaf.dash.board</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="owner_id"/>
+                <filter name="mine" string="My dashboards" domain="[('owner_id', '=', uid)]"/>
+                <separator/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="elaf_dash_board_list_action" model="ir.actions.act_window">
+        <field name="name">Dashboards</field>
+        <field name="res_model">elaf.dash.board</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create a dashboard</p>
+            <p>Open Dashboards > My Dashboards to build it with the visual editor.</p>
+        </field>
+    </record>
+
+    <record id="elaf_dash_item_view_list" model="ir.ui.view">
+        <field name="name">elaf.dash.item.list</field>
+        <field name="model">elaf.dash.item</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="board_id"/>
+                <field name="name"/>
+                <field name="item_type"/>
+                <field name="model_id"/>
+                <field name="aggregation"/>
+                <field name="measure_field_id"/>
+                <field name="groupby_field_id"/>
+                <button name="action_open_records" type="object" string="Open records" icon="open_in_new" class="btn-link"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="elaf_dash_item_view_form" model="ir.ui.view">
+        <field name="name">elaf.dash.item.form</field>
+        <field name="model">elaf.dash.item</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_open_records" type="object" string="Open records" class="btn-secondary"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group string="Data">
+                            <field name="board_id"/>
+                            <field name="item_type"/>
+                            <field name="model_id" options="{'no_create': True, 'no_open': True}"/>
+                            <field name="domain"/>
+                            <field name="date_field_id" options="{'no_create': True, 'no_open': True}"/>
+                            <field name="aggregation"/>
+                            <field name="measure_field_id" options="{'no_create': True, 'no_open': True}"
+                                   invisible="aggregation == 'count'" required="aggregation != 'count'"/>
+                            <field name="invert_sign" invisible="aggregation == 'count'"/>
+                            <field name="groupby_field_id" options="{'no_create': True, 'no_open': True}"
+                                   invisible="item_type == 'kpi'"/>
+                            <field name="granularity" invisible="item_type == 'kpi'"/>
+                            <field name="sort" invisible="item_type == 'kpi'"/>
+                            <field name="limit" invisible="item_type == 'kpi'"/>
+                            <field name="list_mode" invisible="item_type != 'list'"/>
+                            <field name="list_columns" invisible="item_type != 'list' or list_mode != 'flat'"/>
+                        </group>
+                        <group string="Display">
+                            <field name="description"/>
+                            <field name="compare_previous" invisible="item_type != 'kpi'"/>
+                            <field name="target_value" invisible="item_type != 'kpi'"/>
+                            <field name="number_format"/>
+                            <field name="prefix"/>
+                            <field name="suffix"/>
+                            <field name="color"/>
+                            <field name="bar_horizontal" invisible="item_type != 'bar'"/>
+                            <field name="line_area" invisible="item_type != 'line'"/>
+                            <field name="pie_doughnut" invisible="item_type != 'pie'"/>
+                            <field name="show_legend" invisible="item_type == 'kpi' or item_type == 'list'"/>
+                            <field name="action_on_click"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="elaf_dash_item_list_action" model="ir.actions.act_window">
+        <field name="name">Dashboard Items</field>
+        <field name="res_model">elaf.dash.item</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

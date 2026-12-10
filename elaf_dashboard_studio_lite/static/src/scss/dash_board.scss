@@ -1,0 +1,144 @@
+// Dashboard Studio board, editor and items (prefix o_elaf_dash_). RTL-safe: logical properties only.
+$dash-accent: #d6336c;
+$dash-ink: #1f2933;
+$dash-muted: #52606d;
+$dash-line: #d9e2ec;
+$dash-canvas: #f5f7fa;
+$dash-ok: #2b8a3e;
+$dash-bad: #c92a2a;
+$dash-warn: #e67700;
+
+.o_elaf_dash_dashboard {
+    .o_elaf_dash_title { min-width: 0; }
+    .o_elaf_dash_filters {
+        .form-select, .form-control { width: auto; min-width: 120px; }
+        .o_elaf_dash_date { min-width: 140px; }
+    }
+    .o_elaf_dash_toolbar_pro { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+    .o_elaf_dash_locked { color: $dash-muted; border: 1px dashed $dash-line; }
+    .o_elaf_dash_muted { color: $dash-muted; }
+
+    .o_elaf_dash_welcome {
+        text-align: center; padding: 40px 16px; margin-block-end: 16px;
+        h2 { font-size: 20px; }
+        .o_elaf_dash_welcome_actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
+        .o_elaf_dash_new_name { max-width: 240px; }
+    }
+    .o_elaf_dash_edit_hint {
+        background: lighten($dash-accent, 44%); border-inline-start: 4px solid $dash-accent;
+        border-radius: 6px; padding: 8px 12px; margin-block-end: 12px;
+    }
+
+    // 12-column grid with fixed-height rows; positions come from inline styles.
+    .o_elaf_dash_grid_board {
+        display: grid; gap: 12px; margin-block-end: 20px;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        grid-auto-rows: 80px;
+    }
+    &.o_elaf_dash_editing .o_elaf_dash_grid_board {
+        background-image: linear-gradient(to right, rgba(214, 51, 108, .06) 1px, transparent 1px);
+        background-size: calc((100% + 12px) / 12) 100%;
+        border-radius: 8px; outline: 1px dashed rgba(214, 51, 108, .35); outline-offset: 4px;
+    }
+
+    .o_elaf_dash_item {
+        position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 0;
+        background: #fff; border: 1px solid $dash-line; border-radius: 10px; overflow: visible;
+        transition: box-shadow .15s;
+        &:hover { box-shadow: 0 4px 14px rgba(31, 41, 51, .08); }
+    }
+    &.o_elaf_dash_editing .o_elaf_dash_item {
+        border-color: rgba(214, 51, 108, .5);
+        .o_elaf_dash_item_head { cursor: move; background: lighten($dash-accent, 46%); }
+    }
+    .o_elaf_dash_item_head {
+        display: flex; align-items: center; gap: 6px; padding: 8px 10px 4px; min-height: 34px;
+        user-select: none; touch-action: none;
+        .o_elaf_dash_item_title { flex: 1 1 auto; min-width: 0; font-weight: 600; font-size: 13px;
+            white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: $dash-ink; }
+        .o_elaf_dash_item_tools { display: inline-flex; flex: 0 0 auto; opacity: .55; transition: opacity .15s;
+            .btn { padding: 0 4px; color: $dash-muted; } }
+        .o_elaf_dash_move { color: $dash-accent; }
+    }
+    .o_elaf_dash_item:hover .o_elaf_dash_item_tools, .o_elaf_dash_item:focus-within .o_elaf_dash_item_tools { opacity: 1; }
+    .o_elaf_dash_item_body { flex: 1 1 auto; min-height: 0; padding: 4px 10px 10px; display: flex; flex-direction: column; overflow: auto; }
+    .o_elaf_dash_chart_canvas { flex: 1 1 auto; }
+    .o_elaf_dash_resize {
+        position: absolute; inset-inline-end: 2px; inset-block-end: 2px; width: 16px; height: 16px; cursor: nwse-resize;
+        border-inline-end: 3px solid $dash-accent; border-block-end: 3px solid $dash-accent; border-radius: 2px; touch-action: none;
+    }
+    [dir="rtl"] & .o_elaf_dash_resize, &[dir="rtl"] .o_elaf_dash_resize { cursor: nesw-resize; }
+    .o_elaf_dash_details {
+        margin: 0 10px 6px; padding: 8px 10px; border-radius: 6px; background: $dash-canvas; font-size: 12px;
+        ul { padding-inline-start: 18px; }
+    }
+    .o_elaf_dash_item_error {
+        margin: auto; text-align: center; color: $dash-muted; padding: 12px;
+        &.is-access { color: $dash-muted; }
+        &.is-warning { color: darken($dash-warn, 5%); }
+    }
+
+    .o_elaf_dash_kpi_body {
+        cursor: pointer; display: flex; flex-direction: column; justify-content: center; flex: 1 1 auto; border-radius: 6px;
+        &:focus-visible { outline: 2px solid $dash-accent; outline-offset: 2px; }
+    }
+    .o_elaf_dash_kpi_big { font-size: 30px; font-weight: 700; line-height: 1.1; color: $dash-ink; font-variant-numeric: tabular-nums; }
+    .o_elaf_dash_delta { font-size: 12px; margin-top: 4px; font-weight: 600;
+        &.up { color: $dash-ok; } &.down { color: $dash-bad; } .o_elaf_dash_muted { font-weight: 400; } }
+    .o_elaf_dash_target { margin-top: 6px; .o_elaf_dash_progress { margin-block: 4px 2px; } }
+
+    .o_elaf_dash_inline_bar { height: 4px; border-radius: 999px; background: $dash-canvas; margin-top: 3px;
+        > div { height: 100%; border-radius: 999px; background: $dash-accent; } }
+    .o_elaf_dash_bars_table td { padding-block: 5px; }
+    .o_elaf_dash_table tr.o_elaf_dash_clickable { cursor: pointer; &:hover td { background: $dash-canvas; } }
+    .o_elaf_dash_footer_cards { margin-top: 8px; }
+}
+
+// Editor dialog
+.o_elaf_dash_editor_dialog {
+    .o_elaf_dash_editor { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 20px; }
+    h3 { font-size: 14px; font-weight: 600; margin: 14px 0 8px; color: $dash-ink; }
+    h3:first-of-type { margin-top: 0; }
+    .o_elaf_dash_types { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 6px; }
+    .o_elaf_dash_type {
+        display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; font-size: 12px;
+        background: #fff; border: 1px solid $dash-line; border-radius: 8px; color: $dash-ink;
+        .oi { font-size: 18px; color: $dash-accent; }
+        &.active { border-color: $dash-accent; box-shadow: 0 0 0 2px rgba(214, 51, 108, .25); }
+        &.locked { color: $dash-muted; background: $dash-canvas; .oi { color: $dash-muted; } }
+        .o_elaf_dash_lock { display: inline-block; border-radius: 999px; padding: 0 6px; font-size: 10px; font-weight: 600;
+            background: lighten($dash-accent, 40%); color: $dash-accent; .oi { font-size: 10px; color: $dash-accent; } }
+    }
+    .o_elaf_dash_model_picker { position: relative; }
+    .o_elaf_dash_model_list {
+        position: absolute; z-index: 10; inset-inline: 0; max-height: 260px; overflow: auto; list-style: none; margin: 2px 0 0; padding: 4px 0;
+        background: #fff; border: 1px solid $dash-line; border-radius: 6px; box-shadow: 0 6px 18px rgba(31, 41, 51, .12);
+        li { padding: 6px 10px; cursor: pointer; &:hover { background: $dash-canvas; } }
+    }
+    .o_elaf_dash_words { margin: 4px 0 0; padding-inline-start: 18px; color: $dash-muted; }
+    .o_elaf_dash_checks { padding-top: 6px; }
+    .o_elaf_dash_editor_preview { position: sticky; top: 0; align-self: start; }
+    .o_elaf_dash_preview_box { border: 1px solid $dash-line; border-radius: 10px; padding: 12px; min-height: 320px; display: flex; flex-direction: column; justify-content: center; }
+    .o_elaf_dash_kpi_big { font-size: 34px; font-weight: 700; color: $dash-ink; }
+    .o_elaf_dash_muted { color: $dash-muted; }
+    .o_elaf_dash_item_error { text-align: center; color: $dash-muted; &.is-warning { color: $dash-warn; } }
+    .o_elaf_dash_table { width: 100%; td, th { padding: 4px 6px; border-bottom: 1px solid $dash-line; text-align: start; }
+        .num { text-align: end; } }
+}
+
+// Mobile: one column, items keep their height.
+@media (max-width: 767.98px) {
+    .o_elaf_dash_dashboard .o_elaf_dash_grid_board {
+        grid-template-columns: 1fr; grid-template-rows: none !important; grid-auto-rows: auto;
+        .o_elaf_dash_item { grid-column: 1 / -1 !important; grid-row: auto !important; height: calc(var(--elaf-dash-h, 3) * 80px); }
+    }
+    .o_elaf_dash_editor_dialog .o_elaf_dash_editor { grid-template-columns: 1fr; }
+}
+
+// Print: no toolbar, no edit handles, items flow.
+@media print {
+    .o_elaf_dash_dashboard {
+        .o_elaf_dash_filters, .o_elaf_dash_item_tools, .o_elaf_dash_resize, .o_elaf_dash_footer_cards, .o_elaf_dash_banner { display: none !important; }
+        .o_elaf_dash_item { break-inside: avoid; }
+    }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="elaf_dashboard_studio_lite.Chart">
+        <div class="o_elaf_dash_chart_canvas" t-ref="this.root" t-att-style="this.style" dir="ltr"/>
+    </t>
+</templates>
