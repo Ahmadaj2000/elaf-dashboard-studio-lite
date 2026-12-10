@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="elaf_dashboard_studio_lite.Board" owl="1">
+        <div t-attf-class="o_elaf_dash_dashboard o_elaf_dash_board o_action {{ state.editMode ? 'o_elaf_dash_editing' : '' }}">
+            <div class="o_elaf_dash_header">
+                <div class="o_elaf_dash_title">
+                    <h1>
+                        <t t-if="board" t-esc="board.name"/>
+                        <t t-else="">Dashboards</t>
+                        <t t-if="d">
+                            <span t-if="usage.is_pro" class="o_elaf_dash_badge">Pro Edition</span>
+                            <span t-else="" class="o_elaf_dash_badge lite">Lite Edition</span>
+                        </t>
+                    </h1>
+                    <p class="o_elaf_dash_subtitle">Live figures from your Odoo data, computed with your own access rights.</p>
+                </div>
+                <div class="o_elaf_dash_filters" t-if="d and board">
+                    <select t-if="d.boards.length > 1" class="form-select form-select-sm o_elaf_dash_board_select" aria-label="Dashboard" t-on-change="selectBoard">
+                        <t t-foreach="d.boards" t-as="b" t-key="b.id">
+                            <option t-att-value="b.id" t-att-selected="b.id === board.id" t-esc="b.name"/>
+                        </t>
+                    </select>
+                    <select class="form-select form-select-sm o_elaf_dash_period" aria-label="Date filter" t-on-change="setPeriod">
+                        <t t-foreach="periodOptions" t-as="p" t-key="p.key">
+                            <option t-att-value="p.key" t-att-selected="p.key === state.period"><t t-esc="p.label"/><t t-if="p.locked"> 🔒 Pro</t></option>
+                        </t>
+                    </select>
+                    <t t-if="state.period === 'custom'">
+                        <input type="date" class="form-control form-control-sm o_elaf_dash_date" aria-label="From" t-model="state.dateFrom" t-on-change="applyCustom"/>
+                        <input type="date" class="form-control form-control-sm o_elaf_dash_date" aria-label="To" t-model="state.dateTo" t-on-change="applyCustom"/>
+                    </t>
+                    <button class="btn btn-sm btn-secondary" t-on-click="refresh" title="Refresh">
+                        <i class="fa fa-refresh" aria-hidden="true"/> Refresh
+                    </button>
+                    <t t-if="canEdit">
+                        <button t-attf-class="btn btn-sm {{ state.editMode ? 'btn-primary' : 'btn-secondary' }} o_elaf_dash_edit_toggle" t-on-click="toggleEdit">
+                            <i class="fa fa-arrows" aria-hidden="true"/>
+                            <t t-if="state.editMode"> Done</t>
+                            <t t-else=""> Edit layout</t>
+                        </button>
+                        <button class="btn btn-sm btn-primary o_elaf_dash_add_item" t-on-click="addItem">
+                            <i class="fa fa-plus" aria-hidden="true"/> Add item
+                        </button>
+                        <button class="btn btn-sm btn-secondary" t-on-click="openBoardSettings" title="Dashboard settings">
+                            <i class="fa fa-cog" aria-hidden="true"/>
+                        </button>
+                    </t>
+                    <div class="o_elaf_dash_toolbar_pro">
+                        <button t-if="!features.ai" class="btn btn-sm btn-light o_elaf_dash_locked" t-on-click="() => this.proLocked(lockLabels.ai)">
+                            <i class="fa fa-magic" aria-hidden="true"/> AI <span class="o_elaf_dash_lock">Pro</span>
+                        </button>
+                        <button t-if="!features.share" class="btn btn-sm btn-light o_elaf_dash_locked" t-on-click="() => this.proLocked(lockLabels.share)">
+                            <i class="fa fa-share-alt" aria-hidden="true"/> Share <span class="o_elaf_dash_lock">Pro</span>
+                        </button>
+                        <button t-if="!features.tv" class="btn btn-sm btn-light o_elaf_dash_locked" t-on-click="() => this.proLocked(lockLabels.tv)">
+                            <i class="fa fa-television" aria-hidden="true"/> TV <span class="o_elaf_dash_lock">Pro</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div t-if="state.loading and !d" class="o_elaf_dash_state">
+                <i class="fa fa-circle-o-notch fa-spin fa-2x mb-2" aria-hidden="true"/>
+                <div class="o_elaf_dash_state_title">Loading dashboard…</div>
+            </div>
+
+            <div t-elif="state.error" class="o_elaf_dash_state error">
+                <div class="o_elaf_dash_state_title">The dashboard could not be loaded</div>
+                <p t-esc="state.error"/>
+                <button class="btn btn-secondary btn-sm" t-on-click="() => this.load()">Try again</button>
+            </div>
+
+            <t t-elif="d">
+                <div t-if="d.milestone === 'exhausted'" class="o_elaf_dash_banner bad" role="alert">
+                    <span>
+                        Lite limit reached: <t t-esc="usage.items_used"/> of <t t-esc="usage.items_limit"/> items.
+                        Your items keep working and can always be edited or removed.
+                    </span>
+                    <button class="btn btn-sm btn-primary" t-on-click="openComparison">See options</button>
+                </div>
+                <div t-elif="d.milestone === 'warn'" class="o_elaf_dash_banner warn" role="status">
+                    <span>You are close to the Lite limit: <t t-esc="usage.items_used"/> of <t t-esc="usage.items_limit"/> items.</span>
+                    <button class="btn btn-sm btn-secondary" t-on-click="openComparison">Compare editions</button>
+                </div>
+
+                <!-- No board yet -->
+                <div t-if="!board" class="o_elaf_dash_card o_elaf_dash_welcome">
+                    <h2>Build your first dashboard</h2>
+                    <p>Start from the Starter board (contacts and, when installed, sales) or from an empty dashboard.</p>
+                    <t t-if="d.can_create">
+                        <div class="o_elaf_dash_welcome_actions">
+                            <button class="btn btn-primary o_elaf_dash_starter" t-on-click="createStarter" t-att-disabled="state.creating">
+                                <i class="fa fa-magic" aria-hidden="true"/> Create the Starter board
+                            </button>
+                            <input type="text" class="form-control o_elaf_dash_new_name" placeholder="Dashboard name" aria-label="Dashboard name" t-model="state.newBoardName"/>
+                            <button class="btn btn-secondary" t-on-click="createBoard" t-att-disabled="state.creating">Create an empty dashboard</button>
+                        </div>
+                        <p t-if="usage.boards_full" class="text-muted small mt-2 mb-0">
+                            The Lite edition allows <t t-esc="usage.boards_limit"/> dashboard. A dashboard already exists (archived, or of another user); a dashboard manager can see it in Configuration &gt; Dashboards.
+                        </p>
+                    </t>
+                    <p t-else="" class="text-muted mb-0">Ask a dashboard manager for access.</p>
+                </div>
+
+                <t t-else="">
+                    <div t-if="!d.items.length" class="o_elaf_dash_card o_elaf_dash_welcome">
+                        <h2>This dashboard is empty</h2>
+                        <p>Add a KPI, a chart or a list from any model you are allowed to read.</p>
+                        <button t-if="canEdit" class="btn btn-primary" t-on-click="addItem"><i class="fa fa-plus" aria-hidden="true"/> Add your first item</button>
+                    </div>
+
+                    <div t-if="state.editMode" class="o_elaf_dash_edit_hint" role="status">
+                        Drag an item by its title bar, resize it with the corner handle (or focus a handle and use the arrow keys). Changes are saved at once.
+                    </div>
+
+                    <div class="o_elaf_dash_grid_board" t-ref="grid" t-att-style="gridStyle">
+                        <t t-foreach="d.items" t-as="item" t-key="item.id">
+                            <t t-set="data" t-value="itemData(item)"/>
+                            <div t-attf-class="o_elaf_dash_item o_elaf_dash_item_{{ item.item_type }}" t-att-style="itemStyle(item)" t-att-data-item-id="item.id">
+                                <div class="o_elaf_dash_item_head" t-on-pointerdown="(ev) => this.startDrag(ev, item, 'move')">
+                                    <i t-if="state.editMode" class="fa fa-arrows o_elaf_dash_move" role="button" tabindex="0" aria-label="Move" title="Move (arrow keys)"
+                                       t-on-keydown="(ev) => this.onHandleKey(ev, item, 'move')"/>
+                                    <span class="o_elaf_dash_item_title" t-att-title="item.description or item.name" t-esc="item.name"/>
+                                    <span class="o_elaf_dash_item_tools" t-on-pointerdown.stop="noop">
+                                        <button class="btn btn-link btn-sm o_elaf_dash_info" t-on-click="() => this.toggleDetails(item)" title="Explain this number" aria-label="Explain this number">
+                                            <i class="fa fa-info-circle" aria-hidden="true"/>
+                                        </button>
+                                        <button t-if="data.ok and item.action_on_click !== 'none'" class="btn btn-link btn-sm o_elaf_dash_open" t-on-click="() => this.openRecords(item)" title="Open records" aria-label="Open records">
+                                            <i class="fa fa-external-link" aria-hidden="true"/>
+                                        </button>
+                                        <t t-if="canEdit">
+                                            <button class="btn btn-link btn-sm o_elaf_dash_edit" t-on-click="() => this.openEditor(item)" title="Edit" aria-label="Edit">
+                                                <i class="fa fa-pencil" aria-hidden="true"/>
+                                            </button>
+                                            <button t-if="state.editMode" class="btn btn-link btn-sm text-danger o_elaf_dash_delete" t-on-click="() => this.deleteItem(item)" title="Remove" aria-label="Remove">
+                                                <i class="fa fa-trash" aria-hidden="true"/>
+                                            </button>
+                                        </t>
+                                    </span>
+                                </div>
+
+                                <div t-if="state.details[item.id]" class="o_elaf_dash_details">
+                                    <div><strong>Source:</strong> <t t-esc="item.model_label"/></div>
+                                    <div><strong>Period:</strong> <t t-esc="periodText(data)"/></div>
+                                    <div><strong>Filter:</strong>
+                                        <t t-if="data.domain_words and data.domain_words.length">
+                                            <ul class="mb-1"><li t-foreach="data.domain_words" t-as="w" t-key="w_index" t-esc="w"/></ul>
+                                        </t>
+                                        <t t-else=""> all records you may read</t>
+                                    </div>
+                                    <button t-if="data.ok" class="btn btn-sm btn-secondary" t-on-click="() => this.openRecords(item)">Open the records behind this number</button>
+                                </div>
+
+                                <div class="o_elaf_dash_item_body">
+                                    <div t-if="!data.ok" t-attf-class="o_elaf_dash_item_error {{ data.error_kind === 'access' ? 'is-access' : '' }}">
+                                        <i t-attf-class="fa {{ data.error_kind === 'access' ? 'fa-lock' : 'fa-exclamation-triangle' }} me-1" aria-hidden="true"/>
+                                        <t t-esc="data.message"/>
+                                    </div>
+                                    <t t-elif="data.warning or data.warning2">
+                                        <div class="o_elaf_dash_item_error is-warning"><i class="fa fa-exclamation-triangle me-1" aria-hidden="true"/><t t-esc="data.warning or data.warning2"/></div>
+                                    </t>
+                                    <t t-elif="item.item_type === 'kpi'">
+                                        <div class="o_elaf_dash_kpi_body" role="button" tabindex="0" t-on-click="() => this.openRecords(item)" t-on-keydown="(ev) => this.onKpiKey(ev, item)">
+                                            <div class="o_elaf_dash_kpi_big" t-att-style="colorStyle(item)" t-esc="fmt(data.value, item, data)"/>
+                                            <div t-if="data.delta_pct !== null and data.delta_pct !== undefined" t-attf-class="o_elaf_dash_delta {{ data.delta_pct >= 0 ? 'up' : 'down' }}">
+                                                <t t-if="data.delta_pct >= 0">▲</t><t t-else="">▼</t>
+                                                <t t-esc="pct(data.delta_pct)"/>
+                                                <span class="o_elaf_dash_muted" t-att-title="previousTitle(data)"> vs previous period (<t t-esc="fmt(data.previous, item, data)"/>)</span>
+                                            </div>
+                                            <div t-elif="data.previous !== null and data.previous !== undefined" class="o_elaf_dash_muted small">
+                                                Previous period: <t t-esc="fmt(data.previous, item, data)"/>
+                                            </div>
+                                            <div t-if="data.target_pct !== null and data.target_pct !== undefined" class="o_elaf_dash_target">
+                                                <div class="o_elaf_dash_progress" role="progressbar" t-att-aria-valuenow="data.target_pct" aria-valuemin="0" aria-valuemax="100">
+                                                    <div t-att-style="targetStyle(data)"/>
+                                                </div>
+                                                <span class="o_elaf_dash_muted small"><t t-esc="pct(data.target_pct).replace('+', '')"/> of target <t t-esc="fmt(data.target, item, data)"/></span>
+                                            </div>
+                                        </div>
+                                    </t>
+                                    <t t-elif="item.item_type === 'list'">
+                                        <div class="o_elaf_dash_table_wrap">
+                                            <table t-if="data.mode === 'flat'" class="o_elaf_dash_table">
+                                                <thead><tr><th t-foreach="data.headers" t-as="h" t-key="h.name" t-att-class="['integer', 'float', 'monetary'].includes(h.type) ? 'num' : ''" t-esc="h.label"/></tr></thead>
+                                                <tbody>
+                                                    <tr t-foreach="data.rows" t-as="row" t-key="row.id" class="o_elaf_dash_clickable" t-on-click="() => this.openRecord(item, row.id)">
+                                                        <t t-foreach="row.cells" t-as="cell" t-key="cell_index">
+                                                            <td t-if="['integer', 'float', 'monetary'].includes(data.headers[cell_index].type)" class="num" t-esc="fmt(cell, item, null)"/>
+                                                            <td t-elif="data.headers[cell_index].type === 'boolean'"><t t-if="cell">✓</t></td>
+                                                            <td t-else="" t-esc="cell"/>
+                                                        </t>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <table t-else="" class="o_elaf_dash_table o_elaf_dash_bars_table">
+                                                <thead><tr><th t-esc="data.groupby_label"/><th class="num" t-esc="data.measure_label"/></tr></thead>
+                                                <tbody>
+                                                    <tr t-foreach="data.labels" t-as="label" t-key="label_index" class="o_elaf_dash_clickable" t-on-click="() => this.onPointClick(item, label_index)">
+                                                        <td>
+                                                            <div t-esc="label"/>
+                                                            <div class="o_elaf_dash_inline_bar"><div t-att-style="barWidth(data.values[label_index], data)"/></div>
+                                                        </td>
+                                                        <td class="num" t-esc="fmt(data.values[label_index], item, data)"/>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <div t-if="data.mode === 'flat' and data.total > data.rows.length" class="o_elaf_dash_muted small mt-1">
+                                                <a href="#" t-on-click.prevent="() => this.openRecords(item)">All <t t-esc="data.total"/> records</a>
+                                            </div>
+                                            <div t-if="!(data.rows or data.labels).length" class="o_elaf_dash_muted text-center py-3">No records for this period.</div>
+                                        </div>
+                                    </t>
+                                    <t t-elif="bodyComponent(item)">
+                                        <t t-component="bodyComponent(item)" item="item" data="data" board="board" onOpen="(domain, title) => this.openRecords(item, domain, title)" onOpenRecord="(id) => this.openRecord(item, id)"/>
+                                    </t>
+                                    <t t-elif="isChart(item)">
+                                        <div t-if="data.labels and !data.labels.length" class="o_elaf_dash_muted text-center py-4">No records for this period.</div>
+                                        <ElafDashChart t-else="" cfg="item" data="data" palette="board.palette" onPointClick="pointClickHandler(item)"/>
+                                    </t>
+                                </div>
+                                <span t-if="state.editMode" class="o_elaf_dash_resize" role="button" tabindex="0" aria-label="Resize" title="Resize (arrow keys)"
+                                      t-on-pointerdown="(ev) => this.startDrag(ev, item, 'resize')" t-on-keydown="(ev) => this.onHandleKey(ev, item, 'resize')"/>
+                            </div>
+                        </t>
+                    </div>
+                </t>
+
+                <div class="o_elaf_dash_grid o_elaf_dash_footer_cards" t-if="usage.caps_enabled or d.locked_features.length">
+                    <div class="o_elaf_dash_card o_elaf_dash_usage" t-if="usage.caps_enabled">
+                        <h2>Lite usage</h2>
+                        <div><strong t-esc="usage.boards_used"/> of <t t-esc="usage.boards_limit"/> dashboard</div>
+                        <div t-attf-class="o_elaf_dash_progress {{ toneOf(usage.boards_pct) }}" role="progressbar" t-att-aria-valuenow="usage.boards_pct" aria-valuemin="0" aria-valuemax="100">
+                            <div t-att-style="progressStyle(usage.boards_pct)"/>
+                        </div>
+                        <div class="mt-2"><strong t-esc="usage.items_used"/> of <t t-esc="usage.items_limit"/> items (<t t-esc="usage.items_left"/> left)</div>
+                        <div t-attf-class="o_elaf_dash_progress {{ toneOf(usage.items_pct) }}" role="progressbar" t-att-aria-valuenow="usage.items_pct" aria-valuemin="0" aria-valuemax="100">
+                            <div t-att-style="progressStyle(usage.items_pct)"/>
+                        </div>
+                        <div class="text-muted small" t-if="usage.company">Company: <t t-esc="usage.company"/></div>
+                        <div class="mt-3">
+                            <button class="btn btn-sm btn-secondary" t-on-click="openComparison">Lite vs Pro</button>
+                        </div>
+                    </div>
+                    <div class="o_elaf_dash_card" t-if="d.locked_features.length">
+                        <h2>Pro capabilities</h2>
+                        <ul class="o_elaf_dash_locked_list">
+                            <li t-foreach="d.locked_features" t-as="feat" t-key="feat_index">
+                                <i class="fa fa-lock me-1" aria-hidden="true"/><t t-esc="feat"/><span class="o_elaf_dash_lock">Pro</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-sm btn-link px-0 mt-2" t-on-click="openComparison">Compare editions</button>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>

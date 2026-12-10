@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Guard row: operations that may increase Lite usage update it, so they run one at a time. -->
+    <record id="param_limit_guard" model="ir.config_parameter">
+        <field name="key">elaf_dashboard_studio_lite.limit_guard</field>
+        <field name="value">1</field>
+    </record>
+</odoo>
