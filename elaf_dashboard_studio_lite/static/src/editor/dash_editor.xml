@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="elaf_dashboard_studio_lite.ItemEditor">
+        <Dialog title="title" size="'xl'" contentClass="'o_elaf_dash_editor_dialog'">
+            <div class="o_elaf_dash_editor">
+                <div class="o_elaf_dash_editor_form">
+                    <div t-if="state.error" class="alert alert-danger py-2" role="alert" t-esc="state.error"/>
+
+                    <h3>1. Type</h3>
+                    <div class="o_elaf_dash_types">
+                        <t t-foreach="props.itemTypes" t-as="type" t-key="type.key">
+                            <button type="button" t-attf-class="o_elaf_dash_type {{ spec.item_type === type.key ? 'active' : '' }} {{ type.locked ? 'locked' : '' }}"
+                                    t-att-aria-pressed="spec.item_type === type.key ? 'true' : 'false'" t-on-click="() => this.pickType(type)">
+                                <i t-attf-class="fa {{ type.icon }}" aria-hidden="true"/>
+                                <span t-esc="type.label"/>
+                                <span t-if="type.locked" class="o_elaf_dash_lock"><i class="fa fa-lock" aria-hidden="true"/> Pro</span>
+                            </button>
+                        </t>
+                    </div>
+
+                    <h3>2. Data</h3>
+                    <div class="row g-2">
+                        <div class="col-12 o_elaf_dash_model_picker">
+                            <label class="form-label" for="elaf_dash_model">Data source (model)</label>
+                            <input id="elaf_dash_model" type="text" class="form-control" autocomplete="off"
+                                   t-att-placeholder="modelPlaceholder"
+                                   t-att-value="state.showModels ? state.modelSearch : state.modelLabel"
+                                   t-on-focus="openModels" t-on-input="onModelInput"/>
+                            <ul t-if="state.showModels" class="o_elaf_dash_model_list" role="listbox">
+                                <li t-foreach="state.models" t-as="m" t-key="m.model" role="option" t-on-mousedown.prevent="() => this.pickModel(m)">
+                                    <strong t-esc="m.name"/> <span class="o_elaf_dash_muted small" t-esc="m.model"/>
+                                </li>
+                                <li t-if="!state.models.length" class="o_elaf_dash_muted">No model you may read matches.</li>
+                            </ul>
+                        </div>
+                        <t t-if="spec.model">
+                            <div class="col-md-6">
+                                <label class="form-label" for="elaf_dash_agg">Measure</label>
+                                <div class="input-group">
+                                    <select id="elaf_dash_agg" class="form-select" t-on-change="(ev) => this.setField('aggregation', ev)">
+                                        <option value="count" t-att-selected="spec.aggregation === 'count'">Count</option>
+                                        <option value="sum" t-att-selected="spec.aggregation === 'sum'">Sum</option>
+                                        <option value="avg" t-att-selected="spec.aggregation === 'avg'">Average</option>
+                                        <option value="min" t-att-selected="spec.aggregation === 'min'">Minimum</option>
+                                        <option value="max" t-att-selected="spec.aggregation === 'max'">Maximum</option>
+                                    </select>
+                                    <select t-if="spec.aggregation !== 'count'" class="form-select" aria-label="Measure field" t-on-change="(ev) => this.setField('measure', ev)">
+                                        <option value="">Choose a number field</option>
+                                        <t t-foreach="state.fields.measures" t-as="f" t-key="f.name">
+                                            <option t-att-value="f.name" t-att-selected="spec.measure === f.name" t-esc="f.label"/>
+                                        </t>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="elaf_dash_date">Date field (for the date filter)</label>
+                                <select id="elaf_dash_date" class="form-select" t-on-change="(ev) => this.setField('date_field', ev)">
+                                    <option value="">None: ignore the date filter</option>
+                                    <t t-foreach="state.fields.dates" t-as="f" t-key="f.name">
+                                        <option t-att-value="f.name" t-att-selected="spec.date_field === f.name" t-esc="f.label"/>
+                                    </t>
+                                </select>
+                            </div>
+                            <div class="col-md-6" t-if="spec.item_type === 'list'">
+                                <label class="form-label" for="elaf_dash_listmode">List</label>
+                                <select id="elaf_dash_listmode" class="form-select" t-on-change="(ev) => this.setField('list_mode', ev)">
+                                    <option value="grouped" t-att-selected="spec.list_mode === 'grouped'">Grouped (top N groups)</option>
+                                    <option value="flat" t-att-selected="spec.list_mode === 'flat'">Records (top N rows)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6" t-if="spec.item_type === 'list' and spec.list_mode === 'flat'">
+                                <label class="form-label" for="elaf_dash_cols">Columns (Ctrl+click for several)</label>
+                                <select id="elaf_dash_cols" class="form-select" multiple="multiple" size="5" t-on-change="setColumns">
+                                    <t t-foreach="state.fields.columns" t-as="f" t-key="f.name">
+                                        <option t-att-value="f.name" t-att-selected="spec.list_fields.includes(f.name)" t-esc="f.label"/>
+                                    </t>
+                                </select>
+                            </div>
+                            <t t-if="needsGroupby">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="elaf_dash_groupby">Group by</label>
+                                    <select id="elaf_dash_groupby" class="form-select" t-on-change="(ev) => this.setField('groupby', ev)">
+                                        <option value="">Choose a field</option>
+                                        <t t-foreach="state.fields.groups" t-as="f" t-key="f.name">
+                                            <option t-att-value="f.name" t-att-selected="spec.groupby === f.name" t-esc="f.label"/>
+                                        </t>
+                                    </select>
+                                </div>
+                                <div class="col-md-3" t-if="groupIsDate">
+                                    <label class="form-label" for="elaf_dash_gran">By</label>
+                                    <select id="elaf_dash_gran" class="form-select" t-on-change="(ev) => this.setField('granularity', ev)">
+                                        <option value="day" t-att-selected="spec.granularity === 'day'">Day</option>
+                                        <option value="week" t-att-selected="spec.granularity === 'week'">Week</option>
+                                        <option value="month" t-att-selected="spec.granularity === 'month'">Month</option>
+                                        <option value="quarter" t-att-selected="spec.granularity === 'quarter'">Quarter</option>
+                                        <option value="year" t-att-selected="spec.granularity === 'year'">Year</option>
+                                    </select>
+                                </div>
+                            </t>
+                            <div class="col-md-3" t-if="spec.item_type !== 'kpi'">
+                                <label class="form-label" for="elaf_dash_sort">Sort</label>
+                                <select id="elaf_dash_sort" class="form-select" t-on-change="(ev) => this.setField('sort', ev)">
+                                    <option value="value_desc" t-att-selected="spec.sort === 'value_desc'">Largest first</option>
+                                    <option value="value_asc" t-att-selected="spec.sort === 'value_asc'">Smallest first</option>
+                                    <option value="label_asc" t-att-selected="spec.sort === 'label_asc'">A→Z / oldest first</option>
+                                    <option value="label_desc" t-att-selected="spec.sort === 'label_desc'">Z→A / newest first</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3" t-if="spec.item_type !== 'kpi'">
+                                <label class="form-label" for="elaf_dash_limit">Top N</label>
+                                <input id="elaf_dash_limit" type="number" min="1" max="200" class="form-control" t-att-value="spec.limit" t-on-change="(ev) => this.setField('limit', ev)"/>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label" for="elaf_dash_domain">Filter (Odoo domain)</label>
+                                <textarea id="elaf_dash_domain" class="form-control font-monospace" rows="2" dir="ltr" t-att-value="spec.domain"
+                                          t-on-change="(ev) => this.setField('domain', ev)"/>
+                                <div class="form-text">
+                                    Example: [("state", "=", "sale"), ("user_id", "=", %UID)]. Tokens: %UID, %MYCOMPANY, %TODAY, %PERIOD_START, %PERIOD_END.
+                                </div>
+                                <div t-if="state.domainError" class="text-danger small" t-esc="state.domainError"/>
+                                <ul t-elif="state.words.length" class="o_elaf_dash_words small">
+                                    <li t-foreach="state.words" t-as="w" t-key="w_index" t-esc="w"/>
+                                </ul>
+                            </div>
+                        </t>
+                    </div>
+
+                    <h3>3. Display</h3>
+                    <div class="row g-2">
+                        <div class="col-md-6">
+                            <label class="form-label" for="elaf_dash_name">Title</label>
+                            <input id="elaf_dash_name" type="text" class="form-control" t-att-value="spec.name" t-on-change="(ev) => this.setField('name', ev)"/>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label" for="elaf_dash_desc">Tooltip</label>
+                            <input id="elaf_dash_desc" type="text" class="form-control" t-att-value="spec.description" t-on-change="(ev) => this.setField('description', ev)"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label" for="elaf_dash_fmt">Number format</label>
+                            <select id="elaf_dash_fmt" class="form-select" t-on-change="(ev) => this.setField('number_format', ev)">
+                                <option value="auto" t-att-selected="spec.number_format === 'auto'">Automatic</option>
+                                <option value="integer" t-att-selected="spec.number_format === 'integer'">Integer</option>
+                                <option value="decimal" t-att-selected="spec.number_format === 'decimal'">2 decimals</option>
+                                <option value="compact" t-att-selected="spec.number_format === 'compact'">Compact (1.2K)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label" for="elaf_dash_prefix">Prefix</label>
+                            <input id="elaf_dash_prefix" type="text" class="form-control" t-att-value="spec.prefix" t-on-change="(ev) => this.setField('prefix', ev)"/>
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label" for="elaf_dash_suffix">Suffix</label>
+                            <input id="elaf_dash_suffix" type="text" class="form-control" t-att-value="spec.suffix" t-on-change="(ev) => this.setField('suffix', ev)"/>
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label" for="elaf_dash_color">Colour</label>
+                            <input id="elaf_dash_color" type="color" class="form-control form-control-color" t-att-value="spec.color or '#d6336c'" t-on-change="(ev) => this.setField('color', ev)"/>
+                        </div>
+                        <div class="col-md-2">
+                            <label class="form-label" for="elaf_dash_click">On click</label>
+                            <select id="elaf_dash_click" class="form-select" t-on-change="(ev) => this.setField('action_on_click', ev)">
+                                <option value="open" t-att-selected="spec.action_on_click === 'open'">Open records</option>
+                                <option value="drilldown" t-if="props.features and props.features.drill" t-att-selected="spec.action_on_click === 'drilldown'">Drill down</option>
+                                <option value="none" t-att-selected="spec.action_on_click === 'none'">Nothing</option>
+                            </select>
+                        </div>
+                        <div class="col-12 o_elaf_dash_checks">
+                            <label t-if="spec.item_type === 'kpi'" class="form-check form-check-inline">
+                                <input type="checkbox" class="form-check-input" t-att-checked="spec.compare_previous" t-on-change="(ev) => this.setField('compare_previous', ev)"/>
+                                <span class="form-check-label">Compare with the previous period</span>
+                            </label>
+                            <label t-if="spec.measure and spec.aggregation !== 'count'" class="form-check form-check-inline" title="For amounts Odoo stores as negative numbers, e.g. vendor bills in company currency">
+                                <input type="checkbox" class="form-check-input" t-att-checked="spec.invert_sign" t-on-change="(ev) => this.setField('invert_sign', ev)"/>
+                                <span class="form-check-label">Show as positive (reverse sign)</span>
+                            </label>
+                            <label t-if="spec.item_type === 'bar'" class="form-check form-check-inline">
+                                <input type="checkbox" class="form-check-input" t-att-checked="spec.bar_horizontal" t-on-change="(ev) => this.setField('bar_horizontal', ev)"/>
+                                <span class="form-check-label">Horizontal bars</span>
+                            </label>
+                            <label t-if="spec.item_type === 'line'" class="form-check form-check-inline">
+                                <input type="checkbox" class="form-check-input" t-att-checked="spec.line_area" t-on-change="(ev) => this.setField('line_area', ev)"/>
+                                <span class="form-check-label">Fill area</span>
+                            </label>
+                            <label t-if="spec.item_type === 'pie'" class="form-check form-check-inline">
+                                <input type="checkbox" class="form-check-input" t-att-checked="spec.pie_doughnut" t-on-change="(ev) => this.setField('pie_doughnut', ev)"/>
+                                <span class="form-check-label">Doughnut</span>
+                            </label>
+                            <label t-if="previewIsChart" class="form-check form-check-inline">
+                                <input type="checkbox" class="form-check-input" t-att-checked="spec.show_legend" t-on-change="(ev) => this.setField('show_legend', ev)"/>
+                                <span class="form-check-label">Legend</span>
+                            </label>
+                        </div>
+                        <div class="col-md-4" t-if="['kpi', 'gauge'].includes(spec.item_type)">
+                            <label class="form-label" for="elaf_dash_target">Target</label>
+                            <input id="elaf_dash_target" type="number" step="any" class="form-control" t-att-value="spec.target_value" t-on-change="(ev) => this.setField('target_value', ev)"/>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="o_elaf_dash_editor_preview">
+                    <h3>Preview <i t-if="state.previewLoading" class="fa fa-circle-o-notch fa-spin ms-1" aria-hidden="true"/></h3>
+                    <div class="o_elaf_dash_preview_box">
+                        <t t-set="p" t-value="state.preview"/>
+                        <div t-if="!spec.model" class="o_elaf_dash_muted text-center py-5">Choose a data source to see a live preview.</div>
+                        <div t-elif="!p" class="o_elaf_dash_muted text-center py-5">…</div>
+                        <div t-elif="!p.ok" t-attf-class="o_elaf_dash_item_error {{ p.error_kind === 'access' ? 'is-access' : '' }}">
+                            <i class="fa fa-exclamation-triangle me-1" aria-hidden="true"/><t t-esc="p.message"/>
+                        </div>
+                        <div t-elif="p.warning" class="o_elaf_dash_item_error is-warning" t-esc="p.warning"/>
+                        <t t-elif="spec.item_type === 'kpi'">
+                            <div class="o_elaf_dash_kpi_big text-center" t-esc="fmt(p.value)"/>
+                            <div t-if="p.previous !== null and p.previous !== undefined" class="o_elaf_dash_muted text-center small">Previous period: <t t-esc="fmt(p.previous)"/></div>
+                        </t>
+                        <t t-elif="spec.item_type === 'list' and p.mode === 'flat'">
+                            <table class="o_elaf_dash_table">
+                                <thead><tr><th t-foreach="p.headers" t-as="h" t-key="h.name" t-esc="h.label"/></tr></thead>
+                                <tbody><tr t-foreach="p.rows" t-as="row" t-key="row.id"><td t-foreach="row.cells" t-as="cell" t-key="cell_index" t-esc="cell"/></tr></tbody>
+                            </table>
+                        </t>
+                        <t t-elif="spec.item_type === 'list'">
+                            <table class="o_elaf_dash_table">
+                                <tbody><tr t-foreach="p.labels" t-as="label" t-key="label_index"><td t-esc="label"/><td class="num" t-esc="fmt(p.values[label_index])"/></tr></tbody>
+                            </table>
+                        </t>
+                        <t t-elif="previewBody">
+                            <t t-component="previewBody" item="previewCfg" data="p" board="{palette: props.palette}" onOpen="() => {}" onOpenRecord="() => {}"/>
+                        </t>
+                        <t t-elif="previewIsChart">
+                            <ElafDashChart cfg="previewCfg" data="p" palette="props.palette or 'elaf'" height="'300px'"/>
+                        </t>
+                    </div>
+                    <p class="o_elaf_dash_muted small mt-2">
+                        The preview uses the dashboard's current date filter and your own access rights. Each viewer sees the figures their rights allow.
+                    </p>
+                </div>
+            </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary o_elaf_dash_editor_save" t-att-disabled="state.saving" t-on-click="save">Save</button>
+                <button class="btn btn-secondary" t-on-click="props.close">Cancel</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>

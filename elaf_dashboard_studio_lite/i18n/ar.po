@@ -1,0 +1,2679 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* elaf_dashboard_studio_lite
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261102\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 13:32+0000\n"
+"PO-Revision-Date: 2026-12-10 13:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: ar\n"
+"Plural-Forms: \n"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+msgid ""
+"%(feature)s is available in the Pro edition of Dashboard Studio. Open "
+"Dashboards > Lite vs Pro to compare editions."
+msgstr "%(feature)s متاح في النسخة الاحترافية من استوديو لوحات المعلومات. افتح لوحات المعلومات > النسخة المجانية مقابل الاحترافية للمقارنة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "%s (copy)"
+msgstr "%s (نسخة)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "%s dashboard in the database."
+msgstr "%s لوحة معلومات في قاعدة البيانات."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "%s is available in the Pro edition of Dashboard Studio."
+msgstr "%s متاح في النسخة الاحترافية من استوديو لوحات المعلومات."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "(conditions)"
+msgstr "(شروط)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "1. Type"
+msgstr "1. النوع"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid ""
+"11 more item types: stacked bar, bar + line, funnel, gauge, heatmap, "
+"scatter, radar, treemap, by country, pivot table, to-do list"
+msgstr "11 نوعًا إضافيًا من العناصر: أعمدة مكدسة، أعمدة + خط، قمع، مقياس، خريطة حرارية، تشتت، رادار، خريطة شجرية، حسب الدولة، جدول محوري، قائمة مهام"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__number_format__decimal
+msgid "2 decimals"
+msgstr "منزلتان عشريتان"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "2. Data"
+msgstr "2. البيانات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "3. Display"
+msgstr "3. العرض"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "8 ready templates"
+msgstr "8 قوالب جاهزة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "8 ready templates for your installed apps"
+msgstr "8 قوالب جاهزة لتطبيقاتك المثبتة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "A dashboard for every company"
+msgstr "لوحة معلومات لكل الشركات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "A value list of the filter is too long."
+msgstr "قائمة قيم في عامل التصفية طويلة جدًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "AI"
+msgstr "الذكاء الاصطناعي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid ""
+"AI: ask for an item or a dashboard, explain a chart (your own Anthropic key)"
+msgstr "الذكاء الاصطناعي: اطلب عنصرًا أو لوحة، واشرح مخططًا (بمفتاح Anthropic الخاص بك)"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__color
+msgid "Accent colour (hex), empty = palette colour."
+msgstr "لون التمييز (سداسي عشري)، فارغ = لون اللوحة."
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__action_on_click
+msgid "Action On Click"
+msgstr "الإجراء عند النقر"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Add a KPI, a chart or a list from any model you are allowed to read."
+msgstr "أضف مؤشرًا أو مخططًا أو قائمة من أي نموذج يُسمح لك بقراءته."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Add item"
+msgstr "إضافة عنصر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid ""
+"Add unlimited dashboards, 11 more item types, AI that builds items from a question, sharing, alerts,\n"
+"                            scheduled PDF digests, exports, drill-down, templates and TV mode with the Pro edition."
+msgstr "أضف مع النسخة الاحترافية لوحات بلا حد، و11 نوعًا إضافيًا من العناصر، وذكاءً اصطناعيًا يبني العناصر من سؤال، والمشاركة والتنبيهات وملخصات PDF المجدولة والتصدير والتعمق والقوالب ووضع التلفاز."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Add your first item"
+msgstr "أضف عنصرك الأول"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__aggregation
+msgid "Aggregation"
+msgstr "التجميع"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "Alerts"
+msgstr "التنبيهات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "All"
+msgstr "كل"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "All limits are removed. Your Lite dashboards and items were kept."
+msgstr "أُزيلت كل الحدود. تم الاحتفاظ بلوحاتك وعناصرك من النسخة المجانية."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__all
+msgid "All time"
+msgstr "كل الأوقات"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Ask a dashboard manager for access."
+msgstr "اطلب الوصول من مدير لوحات المعلومات."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid ""
+"Ask the AI for an item or a whole dashboard, and “Explain this chart” (your "
+"own API key)"
+msgstr "اطلب من الذكاء الاصطناعي عنصرًا أو لوحة كاملة، و«اشرح هذا المخطط» (بمفتاح API الخاص بك)"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__number_format__auto
+msgid "Automatic"
+msgstr "تلقائي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__avg
+msgid "Average"
+msgstr "المتوسط"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "A→Z / oldest first"
+msgstr "أ←ي / الأقدم أولًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Back to dashboards"
+msgstr "العودة إلى اللوحات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Bar"
+msgstr "أعمدة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Bar + line"
+msgstr "أعمدة + خط"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__bar
+msgid "Bar chart"
+msgstr "مخطط أعمدة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Bar, line, pie and list items"
+msgstr "عناصر الأعمدة والخطوط والدوائر والقوائم"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__board_id
+msgid "Board"
+msgstr "اللوحة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Build your first dashboard"
+msgstr "ابنِ لوحتك الأولى"
+
+#. module: elaf_dashboard_studio_lite
+#: model:res.groups,comment:elaf_dashboard_studio_lite.group_dash_user
+msgid ""
+"Builds and views their own dashboards (and the dashboards shared with them "
+"in Pro). Every number uses the user's own access rights."
+msgstr "يبني لوحاته الخاصة ويعرضها (واللوحات المشاركة معه في النسخة الاحترافية). كل رقم يُحسب بصلاحيات المستخدم نفسه."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "By"
+msgstr "حسب"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "By country"
+msgstr "حسب الدولة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Capability"
+msgstr "الإمكانية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Charts"
+msgstr "المخططات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js:0
+msgid "Choose a data source first."
+msgstr "اختر مصدر البيانات أولًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Choose a data source to see a live preview."
+msgstr "اختر مصدر بيانات لرؤية معاينة حية."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Choose a field"
+msgstr "اختر حقلًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Choose a field to group by."
+msgstr "اختر حقلًا للتجميع."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "Choose a measure to aggregate, or use Count."
+msgstr "اختر مقياسًا للتجميع أو استخدم العدد."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Choose a number field"
+msgstr "اختر حقلًا رقميًا"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__color
+msgid "Color"
+msgstr "اللون"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Colour"
+msgstr "اللون"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Columns (Ctrl+click for several)"
+msgstr "الأعمدة (Ctrl+نقر لاختيار عدة أعمدة)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__number_format__compact
+msgid "Compact (1.2K)"
+msgstr "مختصر (1.2K)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "Companies and individuals"
+msgstr "الشركات والأفراد"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__company_id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Company:"
+msgstr "الشركة:"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Compare editions"
+msgstr "قارن النسخ"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__compare_previous
+msgid "Compare with previous period"
+msgstr "المقارنة بالفترة السابقة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Compare with the previous period"
+msgstr "المقارنة بالفترة السابقة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التهيئة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "Confirmed sales"
+msgstr "المبيعات المؤكدة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "Contacts"
+msgstr "جهات الاتصال"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "Contacts by country"
+msgstr "جهات الاتصال حسب الدولة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__count
+msgid "Count"
+msgstr "العدد"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.actions.act_window,help:elaf_dashboard_studio_lite.elaf_dash_board_list_action
+msgid "Create a dashboard"
+msgstr "أنشئ لوحة معلومات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Create an empty dashboard"
+msgstr "إنشاء لوحة فارغة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Create the Starter board"
+msgstr "إنشاء لوحة البداية"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__create_uid
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__create_date
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__custom
+msgid "Custom range"
+msgstr "فترة مخصصة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_elaf_dash_board
+msgid "Dashboard"
+msgstr "لوحة المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.actions.act_window,name:elaf_dashboard_studio_lite.elaf_dash_item_list_action
+msgid "Dashboard Items"
+msgstr "عناصر لوحات المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "Dashboard Studio"
+msgstr "استوديو لوحات المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_elaf_dash_engine
+msgid "Dashboard Studio data engine"
+msgstr "محرك بيانات استوديو لوحات المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_elaf_dash_edition
+msgid "Dashboard Studio edition helpers"
+msgstr "أدوات نسخة استوديو لوحات المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Dashboard Studio editions"
+msgstr "نسخ استوديو لوحات المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Dashboard as its own menu entry"
+msgstr "اللوحة كعنصر مستقل في القائمة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_elaf_dash_item
+msgid "Dashboard item"
+msgstr "عنصر لوحة المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Dashboard name"
+msgstr "اسم اللوحة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Dashboard settings"
+msgstr "إعدادات اللوحة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: model:ir.actions.act_window,name:elaf_dashboard_studio_lite.elaf_dash_board_list_action
+#: model:ir.actions.client,name:elaf_dashboard_studio_lite.elaf_dash_board_action
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_boards_list
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_root
+#: model:res.groups.privilege,name:elaf_dashboard_studio_lite.res_groups_privilege_elaf_dash
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.res_config_settings_view_form_elaf_dash
+msgid "Dashboards"
+msgstr "لوحات المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_item_view_form
+msgid "Data"
+msgstr "البيانات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Data source (model)"
+msgstr "مصدر البيانات (النموذج)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.res_config_settings_view_form_elaf_dash
+msgid "Data sources"
+msgstr "مصادر البيانات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__date_field_name
+msgid "Date Field Name"
+msgstr "اسم حقل التاريخ"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__date_field_id
+msgid "Date field"
+msgstr "حقل التاريخ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Date field (for the date filter)"
+msgstr "حقل التاريخ (لعامل التاريخ)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Date filter"
+msgstr "عامل التاريخ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Date filters"
+msgstr "عوامل التاريخ"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__granularity
+msgid "Date grouping"
+msgstr "تجميع التاريخ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__day
+msgid "Day"
+msgstr "يوم"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__default_date_from
+msgid "Default Date From"
+msgstr "من تاريخ (افتراضي)"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__default_date_to
+msgid "Default Date To"
+msgstr "إلى تاريخ (افتراضي)"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__default_period
+msgid "Default date filter"
+msgstr "عامل التاريخ الافتراضي"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__description
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__description
+msgid "Description"
+msgstr "الوصف"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Discover Pro"
+msgstr "اكتشف النسخة الاحترافية"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_item_view_form
+msgid "Display"
+msgstr "العرض"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__display_name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_edition__display_name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_engine__display_name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__display_name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Done"
+msgstr "تم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__pie_doughnut
+msgid "Doughnut"
+msgstr "حلقة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid ""
+"Drag an item by its title bar, resize it with the corner handle (or focus a "
+"handle and use the arrow keys). Changes are saved at once."
+msgstr "اسحب العنصر من شريط عنوانه، وغيّر حجمه من مقبض الزاوية (أو ركّز على المقبض واستخدم مفاتيح الأسهم). تُحفظ التغييرات فورًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Drag and resize layout, Arabic right-to-left charts"
+msgstr "تخطيط بالسحب وتغيير الحجم، ومخططات عربية من اليمين إلى اليسار"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Drill down"
+msgstr "التعمق"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Drill down by a second field"
+msgstr "التعمق حسب حقل ثانٍ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Drill down by any second field"
+msgstr "التعمق حسب أي حقل ثانٍ"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__elaf
+msgid "ELAF"
+msgstr "إيلاف"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Each condition of the filter must be (field, operator, value)."
+msgstr "يجب أن يكون كل شرط في عامل التصفية بالشكل (حقل، عامل، قيمة)."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Edit"
+msgstr "تعديل"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js:0
+msgid "Edit item"
+msgstr "تعديل العنصر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Edit layout"
+msgstr "تعديل التخطيط"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__company_id
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__company_id
+msgid "Empty = every company the viewer has selected (Pro)."
+msgstr "فارغ = كل الشركات التي اختارها المستخدم (النسخة الاحترافية)."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid ""
+"Example: [(\"state\", \"=\", \"sale\"), (\"user_id\", \"=\", %UID)]. Tokens:"
+" %UID, %MYCOMPANY, %TODAY, %PERIOD_START, %PERIOD_END."
+msgstr "مثال: [(\"state\", \"=\", \"sale\"), (\"user_id\", \"=\", %UID)]. الرموز: %UID، %MYCOMPANY، %TODAY، %PERIOD_START، %PERIOD_END."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid ""
+"Existing items keep working when a limit is reached and can always be edited"
+" or removed."
+msgstr "تستمر العناصر الحالية في العمل عند بلوغ الحد، ويمكن دائمًا تعديلها أو حذفها."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Explain this number"
+msgstr "اشرح هذا الرقم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "Export"
+msgstr "تصدير"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Export items to Excel, CSV and PNG; dashboards to JSON"
+msgstr "تصدير العناصر إلى Excel وCSV وPNG، واللوحات إلى JSON"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Export to Excel, CSV, PNG; dashboard export and import"
+msgstr "التصدير إلى Excel وCSV وPNG؛ تصدير اللوحات واستيرادها"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_res_config_settings__elaf_dash_extra_deny
+msgid ""
+"Extra models that dashboards may never use, separated by commas (wildcards "
+"allowed, e.g. hr.payslip*, account.analytic.*). Technical models are always "
+"refused."
+msgstr "نماذج إضافية لا يجوز للوحات استخدامها أبدًا، مفصولة بفواصل (يُسمح بأحرف البدل، مثل hr.payslip*، account.analytic.*). النماذج التقنية مرفوضة دائمًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Feature comparison"
+msgstr "مقارنة الميزات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__line_area
+msgid "Fill area"
+msgstr "تعبئة المساحة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__domain
+msgid "Filter"
+msgstr "عامل التصفية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Filter (Odoo domain)"
+msgstr "عامل التصفية (نطاق أودو)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Filter:"
+msgstr "عامل التصفية:"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__invert_sign
+msgid ""
+"For amounts Odoo stores as negative numbers (e.g. vendor bills in company "
+"currency): the figures are shown with the opposite sign."
+msgstr "للمبالغ التي يخزنها أودو بقيم سالبة (مثل فواتير الموردين بعملة الشركة): تُعرض الأرقام بالإشارة المعاكسة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid ""
+"For amounts Odoo stores as negative numbers, e.g. vendor bills in company "
+"currency"
+msgstr "للمبالغ التي يخزنها أودو بقيم سالبة، مثل فواتير الموردين بعملة الشركة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__forest
+msgid "Forest"
+msgstr "الغابة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "From"
+msgstr "من"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Funnel"
+msgstr "قمع"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Gauge"
+msgstr "مقياس"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__groupby_field_id
+msgid "Group by"
+msgstr "تجميع حسب"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__groupby_field_name
+msgid "Groupby Field Name"
+msgstr "اسم حقل التجميع"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__list_mode__grouped
+msgid "Grouped"
+msgstr "مجمّعة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Grouped (top N groups)"
+msgstr "مجمّعة (أعلى N مجموعات)"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__has_message
+msgid "Has Message"
+msgstr "توجد رسالة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Heatmap"
+msgstr "خريطة حرارية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__bar_horizontal
+msgid "Horizontal bars"
+msgstr "أعمدة أفقية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "How upgrading works"
+msgstr "كيف تتم الترقية"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_edition__id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_engine__id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_res_config_settings__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا كان محددًا، فهناك رسائل جديدة تتطلب انتباهك."
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا كان محددًا، فبعض الرسائل بها خطأ في التسليم."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Included"
+msgstr "مضمّن"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid ""
+"Install the Pro module (AI Dashboard Studio) on this database. Your dashboards, items and layout are kept\n"
+"                           exactly as they are, and every Lite limit is removed."
+msgstr "ثبّت الوحدة الاحترافية (AI Dashboard Studio) على قاعدة البيانات هذه. تبقى لوحاتك وعناصرك وتخطيطك كما هي تمامًا، وتُزال كل حدود النسخة المجانية."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__number_format__integer
+msgid "Integer"
+msgstr "عدد صحيح"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__item_count
+msgid "Item Count"
+msgstr "عدد العناصر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Item types: KPI, bar, line, pie and list."
+msgstr "أنواع العناصر: مؤشر، أعمدة، خطي، دائري، قائمة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__item_ids
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_items_list
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+msgid "Items"
+msgstr "العناصر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "Items cannot be grouped by this field."
+msgstr "لا يمكن تجميع العناصر حسب هذا الحقل."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Items cannot be grouped by “%s”."
+msgstr "لا يمكن تجميع العناصر حسب «%s»."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Items cannot be grouped by “%s”: its records are not available to you."
+msgstr "لا يمكن تجميع العناصر حسب «%s»: سجلاته غير متاحة لك."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__kpi
+msgid "KPI card"
+msgstr "بطاقة مؤشر أداء"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "KPI card with previous-period change and target"
+msgstr "بطاقة مؤشر مع التغير عن الفترة السابقة والهدف"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "KPI cards"
+msgstr "بطاقات المؤشرات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__sort__label_asc
+msgid "Label A→Z / oldest first"
+msgstr "التسمية أ←ي / الأقدم أولًا"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__sort__label_desc
+msgid "Label Z→A / newest first"
+msgstr "التسمية ي←أ / الأحدث أولًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__sort__value_desc
+msgid "Largest first"
+msgstr "الأكبر أولًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Last 30 days"
+msgstr "آخر 30 يومًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Last 365 days"
+msgstr "آخر 365 يومًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Last 7 days"
+msgstr "آخر 7 أيام"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Last 90 days"
+msgstr "آخر 90 يومًا"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__write_uid
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__write_date
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Last month"
+msgstr "الشهر الماضي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Last quarter"
+msgstr "الربع الماضي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Last week"
+msgstr "الأسبوع الماضي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Last year"
+msgstr "السنة الماضية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "Latest contacts"
+msgstr "أحدث جهات الاتصال"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__layout_h
+msgid "Layout H"
+msgstr "الارتفاع"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__layout_w
+msgid "Layout W"
+msgstr "العرض"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__layout_x
+msgid "Layout X"
+msgstr "الموضع الأفقي"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__layout_y
+msgid "Layout Y"
+msgstr "الموضع الرأسي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Legend"
+msgstr "وسيلة الإيضاح"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__limit
+msgid "Limit"
+msgstr "الحد"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Line"
+msgstr "خطي"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__line
+msgid "Line chart"
+msgstr "مخطط خطي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__list
+msgid "List"
+msgstr "قائمة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__list_mode
+msgid "List Mode"
+msgstr "وضع القائمة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__list_columns
+msgid "List columns"
+msgstr "أعمدة القائمة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Lists"
+msgstr "القوائم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Lite"
+msgstr "المجانية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Lite Edition"
+msgstr "النسخة المجانية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Lite edition limits"
+msgstr "حدود النسخة المجانية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Lite limit reached:"
+msgstr "تم بلوغ حد النسخة المجانية:"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Lite usage"
+msgstr "استخدام النسخة المجانية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: model:ir.actions.client,name:elaf_dashboard_studio_lite.elaf_dash_comparison_action
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_comparison
+msgid "Lite vs Pro"
+msgstr "النسخة المجانية مقابل الاحترافية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid ""
+"Live figures from your Odoo data, computed with your own access rights."
+msgstr "أرقام حية من بيانات أودو، محسوبة بصلاحياتك."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Live items computed with each viewer's own access rights"
+msgstr "عناصر حية تُحسب بصلاحيات كل مستخدم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Loading dashboard…"
+msgstr "جارٍ تحميل لوحة المعلومات…"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+#. module: elaf_dashboard_studio_lite
+#: model:res.groups,name:elaf_dashboard_studio_lite.group_dash_manager
+msgid "Manager"
+msgstr "مدير"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__max
+msgid "Maximum"
+msgstr "الحد الأقصى"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__measure_field_id
+msgid "Measure"
+msgstr "المقياس"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__measure_field_name
+msgid "Measure Field Name"
+msgstr "اسم حقل المقياس"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Measure field"
+msgstr "حقل المقياس"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__min
+msgid "Minimum"
+msgstr "الحد الأدنى"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__model_id
+msgid "Model"
+msgstr "النموذج"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__model_name
+msgid "Model name"
+msgstr "اسم النموذج"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_res_config_settings__elaf_dash_extra_deny
+msgid "Models refused by Dashboard Studio"
+msgstr "النماذج المرفوضة في استوديو لوحات المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__mono
+msgid "Monochrome"
+msgstr "أحادي اللون"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__month
+msgid "Month"
+msgstr "شهر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "More date filters and a dashboard menu entry"
+msgstr "عوامل تاريخ إضافية وعنصر قائمة للوحة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Move"
+msgstr "نقل"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Move (arrow keys)"
+msgstr "نقل (مفاتيح الأسهم)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Multi-company"
+msgstr "متعدد الشركات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Multi-company dashboards"
+msgstr "لوحات متعددة الشركات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_board
+msgid "My Dashboards"
+msgstr "لوحاتي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "My dashboard"
+msgstr "لوحتي"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_search
+msgid "My dashboards"
+msgstr "لوحاتي"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "New contacts per month"
+msgstr "جهات اتصال جديدة شهريًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js:0
+msgid "New item"
+msgstr "عنصر جديد"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "No"
+msgstr "لا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid ""
+"No AI, alerts, scheduled e-mails, exports, templates (except the Starter "
+"board), drill-down by a second field or TV mode."
+msgstr "لا ذكاء اصطناعي ولا تنبيهات ولا رسائل مجدولة ولا تصدير ولا قوالب (عدا لوحة البداية) ولا تعمق بحقل ثانٍ ولا وضع التلفاز."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "No data"
+msgstr "لا توجد بيانات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "No model you may read matches."
+msgstr "لا يوجد نموذج مطابق يُسمح لك بقراءته."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "No records for this period."
+msgstr "لا توجد سجلات لهذه الفترة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid ""
+"No sharing: the dashboard is visible to its owner and to dashboard managers."
+msgstr "لا مشاركة: اللوحة مرئية لمالكها ولمديري لوحات المعلومات."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "None"
+msgstr "لا شيء"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "None: ignore the date filter"
+msgstr "لا شيء: تجاهل عامل التاريخ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Not included"
+msgstr "غير مضمّن"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__action_on_click__none
+msgid "Nothing"
+msgstr "لا شيء"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__number_format
+msgid "Number Format"
+msgstr "تنسيق الأرقام"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Number format"
+msgstr "تنسيق الأرقام"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__ocean
+msgid "Ocean"
+msgstr "المحيط"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__domain
+msgid ""
+"Odoo domain. Tokens: %UID (you), %MYCOMPANY (current company), %TODAY, "
+"%PERIOD_START and %PERIOD_END (the dashboard's date filter)."
+msgstr "نطاق أودو. الرموز: %UID (أنت)، %MYCOMPANY (الشركة الحالية)، %TODAY، %PERIOD_START و%PERIOD_END (عامل التاريخ في اللوحة)."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "On click"
+msgstr "عند النقر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "One"
+msgstr "واحدة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "One company."
+msgstr "شركة واحدة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "Only a dashboard manager can change the owner of a dashboard."
+msgstr "يمكن لمدير لوحات المعلومات فقط تغيير مالك اللوحة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "Only the owner of “%s” or a dashboard manager can change it."
+msgstr "يمكن فقط لمالك «%s» أو لمدير لوحات المعلومات تعديلها."
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_list
+msgid "Open"
+msgstr "فتح"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.actions.act_window,help:elaf_dashboard_studio_lite.elaf_dash_board_list_action
+msgid "Open Dashboards &gt; My Dashboards to build it with the visual editor."
+msgstr "افتح لوحات المعلومات &gt; لوحاتي لبنائها بالمحرر المرئي."
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+msgid "Open dashboard"
+msgstr "فتح لوحة المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__action_on_click__open
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_item_view_form
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_item_view_list
+msgid "Open records"
+msgstr "فتح السجلات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Open the records behind this number"
+msgstr "فتح السجلات وراء هذا الرقم"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__owner_id
+msgid "Owner"
+msgstr "المالك"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__palette
+msgid "Palette"
+msgstr "لوحة الألوان"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Period:"
+msgstr "الفترة:"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Pie"
+msgstr "دائري"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__pie
+msgid "Pie chart"
+msgstr "مخطط دائري"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Pivot table"
+msgstr "جدول محوري"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Pivot table and to-do list items"
+msgstr "عناصر الجدول المحوري وقائمة المهام"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__prefix
+msgid "Prefix"
+msgstr "البادئة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Preview"
+msgstr "معاينة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Previous period:"
+msgstr "الفترة السابقة:"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Pro"
+msgstr "احترافي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Pro Edition"
+msgstr "النسخة الاحترافية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Pro Edition installed"
+msgstr "النسخة الاحترافية مثبتة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Pro capabilities"
+msgstr "إمكانات النسخة الاحترافية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Pro edition installed"
+msgstr "النسخة الاحترافية مثبتة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "Pro feature"
+msgstr "ميزة احترافية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__quarter
+msgid "Quarter"
+msgstr "ربع سنة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Questions:"
+msgstr "أسئلة:"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Radar"
+msgstr "رادار"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__list_mode__flat
+msgid "Records"
+msgstr "سجلات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Records (top N rows)"
+msgstr "سجلات (أعلى N صفوف)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Refresh"
+msgstr "تحديث"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Remove"
+msgstr "إزالة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "Remove item"
+msgstr "إزالة العنصر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "Remove “%s” from this dashboard?"
+msgstr "إزالة «%s» من هذه اللوحة؟"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Resize"
+msgstr "تغيير الحجم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Resize (arrow keys)"
+msgstr "تغيير الحجم (مفاتيح الأسهم)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Restricted #%s"
+msgstr "مقيّد #%s"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Save"
+msgstr "حفظ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Scatter"
+msgstr "تشتت"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Scheduled PDF digests"
+msgstr "ملخصات PDF مجدولة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Scheduled PDF digests by e-mail"
+msgstr "ملخصات PDF مجدولة بالبريد الإلكتروني"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js:0
+msgid "Search a model: Contacts, Sales Order, Invoice..."
+msgstr "ابحث عن نموذج: جهات الاتصال، أمر البيع، الفاتورة..."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "See options"
+msgstr "عرض الخيارات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:res.groups,comment:elaf_dashboard_studio_lite.group_dash_manager
+msgid ""
+"Sees and manages every dashboard. Still sees only the data their own access "
+"rights allow."
+msgstr "يرى جميع لوحات المعلومات ويديرها، لكنه يرى فقط البيانات التي تسمح بها صلاحياته."
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.actions.act_window,name:elaf_dashboard_studio_lite.elaf_dash_settings_action
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_settings
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Share"
+msgstr "مشاركة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Share dashboards with users and groups (each sees their own numbers)"
+msgstr "مشاركة اللوحات مع المستخدمين والمجموعات (كلٌّ يرى أرقامه)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "Sharing"
+msgstr "المشاركة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Sharing with users and groups"
+msgstr "المشاركة مع المستخدمين والمجموعات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__show_legend
+msgid "Show Legend"
+msgstr "إظهار وسيلة الإيضاح"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__invert_sign
+msgid "Show as positive (reverse sign)"
+msgstr "عرض كقيمة موجبة (عكس الإشارة)"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__description
+msgid "Shown as a tooltip on the item."
+msgstr "يظهر كتلميح على العنصر."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__sort__value_asc
+msgid "Smallest first"
+msgstr "الأصغر أولًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__sort
+msgid "Sort"
+msgstr "الترتيب"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "Source:"
+msgstr "المصدر:"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Stacked bar"
+msgstr "أعمدة مكدسة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid ""
+"Stacked bar, bar + line, funnel, gauge, heatmap, scatter, radar, treemap, by"
+" country"
+msgstr "أعمدة مكدسة، أعمدة + خط، قمع، مقياس، خريطة حرارية، تشتت، رادار، خريطة شجرية، حسب الدولة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid ""
+"Start from the Starter board (contacts and, when installed, sales) or from "
+"an empty dashboard."
+msgstr "ابدأ من لوحة البداية (جهات الاتصال، والمبيعات إن كانت مثبتة) أو من لوحة فارغة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+msgid "Starter"
+msgstr "لوحة البداية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Starter only"
+msgstr "لوحة البداية فقط"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__suffix
+msgid "Suffix"
+msgstr "اللاحقة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__sum
+msgid "Sum"
+msgstr "المجموع"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__sunset
+msgid "Sunset"
+msgstr "الغروب"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Support:"
+msgstr "الدعم:"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "TV"
+msgstr "تلفاز"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "TV mode"
+msgstr "وضع التلفاز"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "TV mode with auto-refresh and rotation"
+msgstr "وضع التلفاز مع التحديث والتناوب التلقائي"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "TV mode with rotation"
+msgstr "وضع التلفاز مع التناوب"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__target_value
+msgid "Target"
+msgstr "الهدف"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.res_config_settings_view_form_elaf_dash
+msgid ""
+"Technical models (ir.*, mail internals, API keys, settings, ...) are always "
+"refused. Add more models here."
+msgstr "النماذج التقنية (ir.*، داخليات البريد، مفاتيح API، الإعدادات...) مرفوضة دائمًا. أضف نماذج أخرى هنا."
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__list_columns
+msgid ""
+"Technical names of the columns of a record list, in order, separated by "
+"commas."
+msgstr "الأسماء التقنية لأعمدة قائمة السجلات بالترتيب، مفصولة بفواصل."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "The Lite edition allows"
+msgstr "تسمح النسخة المجانية بـ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+msgid ""
+"The Lite edition allows %(limit)s dashboard (archived dashboards count too)."
+" Add items to the existing dashboard, or delete it first. The Pro edition "
+"has unlimited dashboards."
+msgstr "تسمح النسخة المبسطة بـ %(limit)s لوحة معلومات (وتُحتسب اللوحات المؤرشفة أيضًا). أضف عناصر إلى اللوحة الحالية أو احذفها أولًا. النسخة الاحترافية بلوحات غير محدودة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+msgid ""
+"The Lite edition allows up to %(limit)s items in total. Remove an item "
+"first. The Pro edition has unlimited items."
+msgstr "تسمح النسخة المجانية بما يصل إلى %(limit)s عناصر إجمالًا. احذف عنصرًا أولًا. النسخة الاحترافية بلا حد للعناصر."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid ""
+"The Lite edition allows up to 6 items. Remove an item, or compare editions."
+msgstr "تسمح النسخة المجانية بـ 6 عناصر كحد أقصى. احذف عنصرًا أو قارن النسخ."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+msgid ""
+"The Lite edition works with one company: %(company)s. The Pro edition "
+"supports multi-company dashboards."
+msgstr "تعمل النسخة المجانية مع شركة واحدة: %(company)s. تدعم النسخة الاحترافية لوحات متعددة الشركات."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "The aggregation “%s” is not allowed."
+msgstr "التجميع «%s» غير مسموح به."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "The colour must be a hex colour such as #d6336c."
+msgstr "يجب أن يكون اللون لونًا سداسيًا عشريًا مثل #d6336c."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "The dashboard could not be loaded"
+msgstr "تعذر تحميل لوحة المعلومات"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__date_field_id
+msgid "The dashboard's date filter applies to this field."
+msgstr "يُطبَّق عامل التاريخ في اللوحة على هذا الحقل."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "The date field must be a date or date-time field."
+msgstr "يجب أن يكون حقل التاريخ من نوع تاريخ أو تاريخ ووقت."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+msgid "The date filter “%s”"
+msgstr "عامل التاريخ «%s»"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid ""
+"The field “%(field)s” does not exist on “%(model)s” or you may not read it."
+msgstr "الحقل «%(field)s» غير موجود في «%(model)s» أو لا يُسمح لك بقراءته."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "The field “%(field)s” does not exist on “%(model)s”."
+msgstr "الحقل «%(field)s» غير موجود في «%(model)s»."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The field “%s” cannot be used in a filter."
+msgstr "لا يمكن استخدام الحقل «%s» في عامل التصفية."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "The field “%s” does not belong to the item's model."
+msgstr "الحقل «%s» لا ينتمي إلى نموذج العنصر."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The filter contains a value that is not allowed."
+msgstr "يحتوي عامل التصفية على قيمة غير مسموح بها."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The filter contains nested values that are not allowed."
+msgstr "يحتوي عامل التصفية على قيم متداخلة غير مسموح بها."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The filter has too many conditions."
+msgstr "عامل التصفية يحتوي على شروط كثيرة جدًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The filter is nested too deeply."
+msgstr "عامل التصفية متداخل بعمق كبير."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid ""
+"The filter is not a valid domain: only a list of conditions with literal "
+"values is accepted, for example [(\"state\", \"=\", \"sale\")]."
+msgstr "عامل التصفية ليس نطاقًا صالحًا: تُقبل فقط قائمة شروط بقيم حرفية، مثل [(\"state\", \"=\", \"sale\")]."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The filter is too long."
+msgstr "عامل التصفية طويل جدًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The filter must be a list of conditions."
+msgstr "يجب أن يكون عامل التصفية قائمة شروط."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The filter uses “%s”, whose records are not available to you."
+msgstr "يستخدم عامل التصفية «%s» وسجلاته غير متاحة لك."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+msgid "The item type “%s”"
+msgstr "نوع العنصر «%s»"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid "The layout could not be saved."
+msgstr "تعذر حفظ التخطيط."
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.constraint,message:elaf_dashboard_studio_lite.constraint_elaf_dash_item_limit_range
+msgid "The limit must be between 0 and 200."
+msgstr "يجب أن يكون الحد بين 0 و200."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "The measure must be a number field."
+msgstr "يجب أن يكون المقياس حقلًا رقميًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid ""
+"The measure of this item is missing (the field may have been removed). "
+"Choose a measure, or use Count."
+msgstr "مقياس هذا العنصر مفقود (ربما أُزيل الحقل). اختر مقياسًا أو استخدم العدّ."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid ""
+"The model “%s” is not available for dashboards (unknown, technical or not "
+"readable by you)."
+msgstr "النموذج «%s» غير متاح للوحات المعلومات (غير معروف أو تقني أو لا يمكنك قراءته)."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "The operator “%s” is not allowed in a filter."
+msgstr "العامل «%s» غير مسموح به في عامل التصفية."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid ""
+"The preview uses the dashboard's current date filter and your own access "
+"rights. Each viewer sees the figures their rights allow."
+msgstr "تستخدم المعاينة عامل التاريخ الحالي للوحة وصلاحياتك. يرى كل مستخدم الأرقام التي تسمح بها صلاحياته."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid ""
+"These records are in several currencies and the model has no company-"
+"currency amount: the total is not shown to avoid a wrong figure."
+msgstr "هذه السجلات بعملات متعددة ولا يحتوي النموذج على مبلغ بعملة الشركة: لا يُعرض الإجمالي تجنبًا لرقم خاطئ."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid ""
+"These records are in several currencies. Choose the company-currency measure"
+" “%s” to get one total."
+msgstr "هذه السجلات بعدة عملات. اختر المقياس بعملة الشركة «%s» للحصول على إجمالي واحد."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "This dashboard is empty"
+msgstr "هذه اللوحة فارغة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "This dashboard no longer exists."
+msgstr "لوحة المعلومات هذه لم تعد موجودة."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "This item could not be computed. Check its settings."
+msgstr "تعذر حساب هذا العنصر. تحقق من إعداداته."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "This item no longer exists."
+msgstr "هذا العنصر لم يعد موجودًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__this_month
+msgid "This month"
+msgstr "هذا الشهر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "This page could not be loaded"
+msgstr "تعذر تحميل هذه الصفحة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__this_quarter
+msgid "This quarter"
+msgstr "هذا الربع"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__this_week
+msgid "This week"
+msgstr "هذا الأسبوع"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__this_year
+msgid "This year"
+msgstr "هذه السنة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Threshold alerts (e-mail, chatter, activity)"
+msgstr "تنبيهات الحدود (بريد، محادثة، نشاط)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Threshold alerts by e-mail, chatter and activity"
+msgstr "تنبيهات الحدود عبر البريد والمحادثة والأنشطة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Title"
+msgstr "العنوان"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "To"
+msgstr "إلى"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "To-do list"
+msgstr "قائمة مهام"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__today
+msgid "Today"
+msgstr "اليوم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Tooltip"
+msgstr "التلميح"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Top N"
+msgstr "أعلى N"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__limit
+msgid "Top N groups or rows (max 200)."
+msgstr "أعلى N من المجموعات أو الصفوف (200 كحد أقصى)."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Treemap"
+msgstr "خريطة شجرية"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Try again"
+msgstr "حاول مرة أخرى"
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__item_type
+msgid "Type"
+msgstr "النوع"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Unknown date filter: %s"
+msgstr "عامل تاريخ غير معروف: %s"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "Unknown date grouping “%s”."
+msgstr "تجميع تاريخ غير معروف «%s»."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Unknown item type “%s”."
+msgstr "نوع عنصر غير معروف «%s»."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Unknown operator “%s” in the filter."
+msgstr "عامل غير معروف «%s» في عامل التصفية."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Unlimited"
+msgstr "بلا حد"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Unlimited dashboards and items"
+msgstr "لوحات وعناصر بلا حد"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Up to %s items in total."
+msgstr "حتى %s عناصر إجمالًا."
+
+#. module: elaf_dashboard_studio_lite
+#: model:res.groups,name:elaf_dashboard_studio_lite.group_dash_user
+msgid "User"
+msgstr "مستخدم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__week
+msgid "Week"
+msgstr "أسبوع"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "What each edition includes, and what your dashboards do today."
+msgstr "ما تتضمنه كل نسخة، وما تقدمه لوحاتك اليوم."
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+msgid "What this dashboard is for..."
+msgstr "الغرض من لوحة المعلومات..."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__year
+msgid "Year"
+msgstr "سنة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "Yes"
+msgstr "نعم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "Yesterday"
+msgstr "أمس"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "You are close to the Lite limit:"
+msgstr "اقتربت من حد النسخة المجانية:"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+msgid "You don't have access to this data."
+msgstr "ليست لديك صلاحية الوصول إلى هذه البيانات."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "You need the Dashboards / User access right."
+msgstr "تحتاج إلى صلاحية لوحات المعلومات / مستخدم."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "Your dashboards today (real data)"
+msgstr "لوحاتك اليوم (بيانات حقيقية)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+msgid ""
+"Your first dashboard item is live. Every number uses each viewer's own "
+"access rights."
+msgstr "أول عنصر في لوحتك يعمل الآن. كل رقم يُحسب بصلاحيات كل مستخدم."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+msgid "Z→A / newest first"
+msgstr "ي←أ / الأحدث أولًا"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "all records you may read"
+msgstr "كل السجلات التي يُسمح لك بقراءتها"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "and"
+msgstr "و"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "any date"
+msgstr "أي تاريخ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "contains"
+msgstr "يحتوي على"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "dashboard"
+msgstr "لوحة معلومات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "dashboard,"
+msgstr "لوحة معلومات،"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid ""
+"dashboard. A dashboard already exists (archived, or of another user); a "
+"dashboard manager can see it in Configuration > Dashboards."
+msgstr "لوحة معلومات. توجد لوحة بالفعل (مؤرشفة أو لمستخدم آخر)، ويمكن لمدير لوحات المعلومات رؤيتها في الإعدادات > لوحات المعلومات."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "does not contain"
+msgstr "لا يحتوي على"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+msgid "e.g. Sales overview"
+msgstr "مثال: نظرة عامة على المبيعات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "empty"
+msgstr "فارغ"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "has none matching"
+msgstr "لا يحتوي على مطابق"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "has one matching"
+msgstr "يحتوي على مطابق"
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.res_config_settings_view_form_elaf_dash
+msgid "hr.payslip*, account.analytic.*"
+msgstr "hr.payslip*, account.analytic.*"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is"
+msgstr "هو"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is above"
+msgstr "فوق"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is after / above"
+msgstr "بعد / أعلى من"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is before / below"
+msgstr "قبل / أقل من"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is none of"
+msgstr "ليس أيًا من"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is not"
+msgstr "ليس"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is on or after / at least"
+msgstr "في أو بعد / على الأقل"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is on or before / at most"
+msgstr "في أو قبل / على الأكثر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is one of"
+msgstr "أحد"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "is under"
+msgstr "تحت"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "items"
+msgstr "عناصر"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "items ("
+msgstr "عناصر ("
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "items."
+msgstr "عناصر."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid ""
+"items.\n"
+"                        Your items keep working and can always be edited or removed."
+msgstr "عناصر. تستمر عناصرك في العمل ويمكن دائمًا تعديلها أو حذفها."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "left)"
+msgstr "متبقية)"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "matches"
+msgstr "يطابق"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "not"
+msgstr "ليس"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+msgid "of"
+msgstr "من"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "of target"
+msgstr "من الهدف"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "or"
+msgstr "أو"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "records"
+msgstr "السجلات"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "set"
+msgstr "محدد"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "vs previous period ("
+msgstr "مقارنة بالفترة السابقة ("
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "yes"
+msgstr "نعم"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "“%s” cannot be summed: choose a stored number field."
+msgstr "لا يمكن جمع «%s»: اختر حقلًا رقميًا مخزنًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "“%s” is not a stored date field."
+msgstr "«%s» ليس حقل تاريخ مخزنًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "“%s” is not a valid field path."
+msgstr "«%s» ليس مسار حقل صالحًا."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+msgid "“Open records” with the filter in plain words"
+msgstr "«فتح السجلات» مع شرح عامل التصفية بكلمات واضحة"
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-python
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+msgid "“any” needs a relational field and a list of conditions."
+msgstr "يحتاج «any» إلى حقل علائقي وقائمة شروط."
+
+#. module: elaf_dashboard_studio_lite
+#. odoo-javascript
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+msgid "🔒 Pro"
+msgstr "🔒 احترافي"

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_elaf_dash_root" name="Dashboards" sequence="4"
+              web_icon="elaf_dashboard_studio_lite,static/description/icon.png"
+              groups="group_dash_user"/>
+
+    <menuitem id="menu_elaf_dash_board" name="My Dashboards" parent="menu_elaf_dash_root"
+              action="elaf_dash_board_action" sequence="1"/>
+    <menuitem id="menu_elaf_dash_config" name="Configuration" parent="menu_elaf_dash_root" sequence="50"/>
+    <menuitem id="menu_elaf_dash_boards_list" name="Dashboards" parent="menu_elaf_dash_config"
+              action="elaf_dash_board_list_action" sequence="10"/>
+    <menuitem id="menu_elaf_dash_items_list" name="Items" parent="menu_elaf_dash_config"
+              action="elaf_dash_item_list_action" sequence="20"/>
+    <menuitem id="menu_elaf_dash_settings" name="Settings" parent="menu_elaf_dash_config"
+              action="elaf_dash_settings_action" sequence="90" groups="base.group_system"/>
+    <menuitem id="menu_elaf_dash_comparison" name="Lite vs Pro" parent="menu_elaf_dash_root"
+              action="elaf_dash_comparison_action" sequence="95"/>
+</odoo>
