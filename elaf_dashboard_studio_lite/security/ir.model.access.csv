@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_elaf_dash_board_user,elaf.dash.board user,model_elaf_dash_board,group_dash_user,1,1,1,1
+access_elaf_dash_board_manager,elaf.dash.board manager,model_elaf_dash_board,group_dash_manager,1,1,1,1
+access_elaf_dash_item_user,elaf.dash.item user,model_elaf_dash_item,group_dash_user,1,1,1,1
+access_elaf_dash_item_manager,elaf.dash.item manager,model_elaf_dash_item,group_dash_manager,1,1,1,1
+access_ir_model_elaf_dash_user,ir.model read for dashboard users,base.model_ir_model,group_dash_user,1,0,0,0
+access_ir_model_fields_elaf_dash_user,ir.model.fields read for dashboard users,base.model_ir_model_fields,group_dash_user,1,0,0,0
