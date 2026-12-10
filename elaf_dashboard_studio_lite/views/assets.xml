@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Odoo 14: no manifest 'assets' key. Backend JS and SCSS are added to web.assets_backend here;
+         OWL templates are listed in the manifest 'qweb' key. ECharts is not in the bundle: it is
+         loaded on demand by dash_utils.js (ajax.loadJS), from this module. -->
+    <template id="assets_backend" name="Dashboard Studio Lite assets" inherit_id="web.assets_backend">
+        <xpath expr="." position="inside">
+            <link rel="stylesheet" type="text/scss" href="/elaf_dashboard_studio_lite/static/src/scss/elaf_tokens.scss"/>
+            <link rel="stylesheet" type="text/scss" href="/elaf_dashboard_studio_lite/static/src/scss/dash_board.scss"/>
+            <script type="text/javascript" src="/elaf_dashboard_studio_lite/static/src/board/dash_compat.js"/>
+            <script type="text/javascript" src="/elaf_dashboard_studio_lite/static/src/board/dash_utils.js"/>
+            <script type="text/javascript" src="/elaf_dashboard_studio_lite/static/src/board/dash_chart.js"/>
+            <script type="text/javascript" src="/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js"/>
+            <script type="text/javascript" src="/elaf_dashboard_studio_lite/static/src/board/dash_board.js"/>
+            <script type="text/javascript" src="/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.js"/>
+        </xpath>
+    </template>
+</odoo>

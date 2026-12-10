@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Odoo 14: dialogs of the dashboard (15: web.Dialog rendered by the dialog service). The body and
+     footer templates of a dialog class are rendered with a dynamic t-call, as in Odoo 15, inside
+     Odoo 14's OWL dialog (a portal in body). One root node per template. -->
+<templates xml:space="preserve">
+    <t t-name="elaf_dashboard_studio_lite.Dialog" owl="1">
+        <ElafDashOwlDialog title="title" size="owlSize" contentClass="owlContentClass" t-on-dialog-closed="close">
+            <t t-call="{{ constructor.bodyTemplate }}"/>
+            <t t-set-slot="buttons">
+                <t t-call="{{ constructor.footerTemplate }}"/>
+            </t>
+        </ElafDashOwlDialog>
+    </t>
+
+    <t t-name="elaf_dashboard_studio_lite.DialogBodyEmpty" owl="1">
+        <div/>
+    </t>
+
+    <t t-name="elaf_dashboard_studio_lite.DialogFooterDefault" owl="1">
+        <button class="btn btn-primary" t-on-click="close">Ok</button>
+    </t>
+
+    <t t-name="elaf_dashboard_studio_lite.ConfirmBody" owl="1">
+        <p t-esc="props.body"/>
+    </t>
+
+    <t t-name="elaf_dashboard_studio_lite.ConfirmFooter" owl="1">
+        <div>
+            <button class="btn btn-primary" t-on-click="_confirm">Ok</button>
+            <button class="btn btn-secondary ml-1" t-on-click="_cancel">Cancel</button>
+        </div>
+    </t>
+
+    <t t-name="elaf_dashboard_studio_lite.DialogHost" owl="1">
+        <div class="o_elaf_dash_dialogs">
+            <t t-foreach="dialogs" t-as="dlg" t-key="dlg.id">
+                <t t-component="dlg.Class" t-props="dlg.props"/>
+            </t>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,2901 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* elaf_dashboard_studio_lite
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0-20231106\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 16:47+0000\n"
+"PO-Revision-Date: 2026-12-10 16:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+#, python-format
+msgid ""
+"%(feature)s is available in the Pro edition of Dashboard Studio. Open "
+"Dashboards > Lite vs Pro to compare editions."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "%s (copy)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "%s dashboard in the database."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "%s is available in the Pro edition of Dashboard Studio."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "1. Type"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid ""
+"11 more item types: stacked bar, bar + line, funnel, gauge, heatmap, "
+"scatter, radar, treemap, by country, pivot table, to-do list"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "15"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__number_format__decimal
+#, python-format
+msgid "2 decimals"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "2. Data"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "3. Display"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "8 ready templates"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "8 ready templates for your installed apps"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "A dashboard for every company"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "A value list of the filter is too long."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "AI"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid ""
+"AI: ask for an item or a dashboard, explain a chart (your own Anthropic key)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__color
+msgid "Accent colour (hex), empty = palette colour."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__action_on_click
+msgid "Action On Click"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__active
+msgid "Active"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Add a KPI, a chart or a list from any model you are allowed to read."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Add item"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid ""
+"Add unlimited dashboards, 11 more item types, AI that builds items from a "
+"question, sharing, alerts, scheduled PDF digests, exports, drill-down, "
+"templates and TV mode with the Pro edition."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Add your first item"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__aggregation
+msgid "Aggregation"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "Alerts"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "All"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "All limits are removed. Your Lite dashboards and items were kept."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__all
+#, python-format
+msgid "All time"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Ask a dashboard manager for access."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid ""
+"Ask the AI for an item or a whole dashboard, and “Explain this chart” (your "
+"own API key)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__number_format__auto
+#, python-format
+msgid "Automatic"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__avg
+#, python-format
+msgid "Average"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "A→Z / oldest first"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Back to dashboards"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Bar"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Bar + line"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__bar
+msgid "Bar chart"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Bar, line, pie and list items"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__board_id
+msgid "Board"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Build your first dashboard"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:res.groups,comment:elaf_dashboard_studio_lite.group_dash_user
+msgid ""
+"Builds and views their own dashboards (and the dashboards shared with them "
+"in Pro). Every number uses the user's own access rights."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "By"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "By country"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_compat.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Cancel"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Capability"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Charts"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js:0
+#, python-format
+msgid "Choose a data source first."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Choose a data source to see a live preview."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Choose a field"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Choose a field to group by."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "Choose a measure to aggregate, or use Count."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Choose a number field"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__color
+msgid "Color"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Colour"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Columns (Ctrl+click for several)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__number_format__compact
+#, python-format
+msgid "Compact (1.2K)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Companies"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "Companies and individuals"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__company_id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__company_id
+msgid "Company"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Company:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Compare editions"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__compare_previous
+msgid "Compare with previous period"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Compare with the previous period"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_config
+msgid "Configuration"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_compat.js:0
+#, python-format
+msgid "Confirmation"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "Confirmed sales"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "Contacts"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "Contacts by country"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__count
+#, python-format
+msgid "Count"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.actions.act_window,help:elaf_dashboard_studio_lite.elaf_dash_board_list_action
+msgid "Create a dashboard"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Create an empty dashboard"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Create the Starter board"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__create_uid
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__create_date
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__custom
+#, python-format
+msgid "Custom range"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_elaf_dash_board
+#, python-format
+msgid "Dashboard"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.actions.act_window,name:elaf_dashboard_studio_lite.elaf_dash_item_list_action
+msgid "Dashboard Items"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "Dashboard Studio"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_elaf_dash_engine
+msgid "Dashboard Studio data engine"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_elaf_dash_edition
+msgid "Dashboard Studio edition helpers"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Dashboard Studio editions"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Dashboard as its own menu entry"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model,name:elaf_dashboard_studio_lite.model_elaf_dash_item
+msgid "Dashboard item"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Dashboard name"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Dashboard settings"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: model:ir.actions.act_window,name:elaf_dashboard_studio_lite.elaf_dash_board_list_action
+#: model:ir.actions.client,name:elaf_dashboard_studio_lite.elaf_dash_board_action
+#: model:ir.module.category,name:elaf_dashboard_studio_lite.module_category_elaf_dash
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_boards_list
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_root
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.res_config_settings_view_form_elaf_dash
+#, python-format
+msgid "Dashboards"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_item_view_form
+msgid "Data"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Data source (model)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.res_config_settings_view_form_elaf_dash
+#, python-format
+msgid "Data sources"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__date_field_name
+msgid "Date Field Name"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__date_field_id
+msgid "Date field"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Date field (for the date filter)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Date filter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Date filters"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__granularity
+msgid "Date grouping"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__day
+#, python-format
+msgid "Day"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__default_date_from
+msgid "Default Date From"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__default_date_to
+msgid "Default Date To"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__default_period
+msgid "Default date filter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__description
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__description
+msgid "Description"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Discover Pro"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_item_view_form
+msgid "Display"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__display_name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_edition__display_name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_engine__display_name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__display_name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Done"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__pie_doughnut
+#, python-format
+msgid "Doughnut"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid ""
+"Drag an item by its title bar, resize it with the corner handle (or focus a "
+"handle and use the arrow keys). Changes are saved at once."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Drag and resize layout, Arabic right-to-left charts"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Drill down"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Drill down by a second field"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Drill down by any second field"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__elaf
+msgid "ELAF"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Each condition of the filter must be (field, operator, value)."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Edit"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js:0
+#, python-format
+msgid "Edit item"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Edit layout"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__company_id
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__company_id
+msgid "Empty = every company the viewer has selected (Pro)."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid ""
+"Example: [(\"state\", \"=\", \"sale\"), (\"user_id\", \"=\", %UID)]. Tokens:"
+" %UID, %MYCOMPANY, %TODAY, %PERIOD_START, %PERIOD_END."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid ""
+"Existing items keep working when a limit is reached and can always be edited"
+" or removed."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Explain this number"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "Export"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Export items to Excel, CSV and PNG; dashboards to JSON"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Export to Excel, CSV, PNG; dashboard export and import"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_res_config_settings__elaf_dash_extra_deny
+msgid ""
+"Extra models that dashboards may never use, separated by commas (wildcards "
+"allowed, e.g. hr.payslip*, account.analytic.*). Technical models are always "
+"refused."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Feature comparison"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__line_area
+#, python-format
+msgid "Fill area"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__domain
+msgid "Filter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Filter (Odoo domain)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Filter:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_channel_ids
+msgid "Followers (Channels)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__invert_sign
+msgid ""
+"For amounts Odoo stores as negative numbers (e.g. vendor bills in company "
+"currency): the figures are shown with the opposite sign."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid ""
+"For amounts Odoo stores as negative numbers, e.g. vendor bills in company "
+"currency"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__forest
+msgid "Forest"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "From"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Funnel"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Gauge"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__groupby_field_id
+#, python-format
+msgid "Group by"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__groupby_field_name
+msgid "Groupby Field Name"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__list_mode__grouped
+msgid "Grouped"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Grouped (top N groups)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Heatmap"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__bar_horizontal
+#, python-format
+msgid "Horizontal bars"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "How upgrading works"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_edition__id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_engine__id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__id
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_needaction
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_unread
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Included"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid ""
+"Install the Pro module (AI Dashboard Studio) on this database. Your "
+"dashboards, items and layout are kept exactly as they are, and every Lite "
+"limit is removed."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__number_format__integer
+#, python-format
+msgid "Integer"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__item_count
+msgid "Item Count"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Item types: KPI, bar, line, pie and list."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__item_ids
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_items_list
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+#, python-format
+msgid "Items"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "Items cannot be grouped by this field."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Items cannot be grouped by “%s”."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Items cannot be grouped by “%s”: its records are not available to you."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__kpi
+#, python-format
+msgid "KPI card"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "KPI card with previous-period change and target"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "KPI cards"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__sort__label_asc
+msgid "Label A→Z / oldest first"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__sort__label_desc
+msgid "Label Z→A / newest first"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__sort__value_desc
+#, python-format
+msgid "Largest first"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Last 30 days"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Last 365 days"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Last 7 days"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Last 90 days"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board____last_update
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_edition____last_update
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_engine____last_update
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item____last_update
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_res_config_settings____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__write_uid
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__write_date
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Last month"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Last quarter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Last week"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Last year"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "Latest contacts"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__layout_h
+msgid "Layout H"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__layout_w
+msgid "Layout W"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__layout_x
+msgid "Layout X"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__layout_y
+msgid "Layout Y"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Legend"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__limit
+msgid "Limit"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Line"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__line
+msgid "Line chart"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__list
+#, python-format
+msgid "List"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__list_mode
+msgid "List Mode"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__list_columns
+msgid "List columns"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Lists"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Lite"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Lite Edition"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Lite edition limits"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Lite limit reached:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Lite usage"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: model:ir.actions.client,name:elaf_dashboard_studio_lite.elaf_dash_comparison_action
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_comparison
+#, python-format
+msgid "Lite vs Pro"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid ""
+"Live figures from your Odoo data, computed with your own access rights."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Live items computed with each viewer's own access rights"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Loading dashboard…"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Loading…"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_main_attachment_id
+msgid "Main Attachment"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:res.groups,name:elaf_dashboard_studio_lite.group_dash_manager
+msgid "Manager"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__max
+#, python-format
+msgid "Maximum"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__measure_field_id
+#, python-format
+msgid "Measure"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__measure_field_name
+msgid "Measure Field Name"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Measure field"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__min
+#, python-format
+msgid "Minimum"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__model_id
+msgid "Model"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__model_name
+msgid "Model name"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_res_config_settings__elaf_dash_extra_deny
+msgid "Models refused by Dashboard Studio"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__mono
+msgid "Monochrome"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__month
+#, python-format
+msgid "Month"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "More date filters and a dashboard menu entry"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Move"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Move (arrow keys)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Multi-company"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Multi-company dashboards"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_board
+msgid "My Dashboards"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "My dashboard"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_search
+msgid "My dashboards"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__name
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__name
+msgid "Name"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "New contacts per month"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js:0
+#, python-format
+msgid "New item"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "No"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid ""
+"No AI, alerts, scheduled e-mails, exports, templates (except the Starter "
+"board), drill-down by a second field or TV mode."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "No data"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "No model you may read matches."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "No records for this period."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid ""
+"No sharing: the dashboard is visible to its owner and to dashboard managers."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "None"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "None: ignore the date filter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Not included"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__action_on_click__none
+#, python-format
+msgid "Nothing"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__number_format
+msgid "Number Format"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Number format"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_board__message_unread_counter
+msgid "Number of unread messages"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__ocean
+msgid "Ocean"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__domain
+msgid ""
+"Odoo domain. Tokens: %UID (you), %MYCOMPANY (current company), %TODAY, "
+"%PERIOD_START and %PERIOD_END (the dashboard's date filter)."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_compat.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_compat.xml:0
+#, python-format
+msgid "Ok"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "On click"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "One"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "One company."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "Only a dashboard manager can change the owner of a dashboard."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "Only the owner of “%s” or a dashboard manager can change it."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_list
+msgid "Open"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.actions.act_window,help:elaf_dashboard_studio_lite.elaf_dash_board_list_action
+msgid "Open Dashboards &gt; My Dashboards to build it with the visual editor."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+msgid "Open dashboard"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__action_on_click__open
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_item_view_form
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_item_view_list
+#, python-format
+msgid "Open records"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Open the records behind this number"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__owner_id
+msgid "Owner"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__palette
+msgid "Palette"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Period:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Pie"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__item_type__pie
+msgid "Pie chart"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Pivot table"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Pivot table and to-do list items"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__prefix
+#, python-format
+msgid "Prefix"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Preview"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Previous period:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Pro"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Pro Edition"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Pro Edition installed"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Pro capabilities"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Pro edition installed"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "Pro feature"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__quarter
+#, python-format
+msgid "Quarter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Questions:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Radar"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__list_mode__flat
+msgid "Records"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Records (top N rows)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Refresh"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Remove"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "Remove item"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "Remove “%s” from this dashboard?"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Resize"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Resize (arrow keys)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Restricted #%s"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Save"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Scatter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Scheduled PDF digests"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Scheduled PDF digests by e-mail"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.js:0
+#, python-format
+msgid "Search a model: Contacts, Sales Order, Invoice..."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "See options"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:res.groups,comment:elaf_dashboard_studio_lite.group_dash_manager
+msgid ""
+"Sees and manages every dashboard. Still sees only the data their own access "
+"rights allow."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.actions.act_window,name:elaf_dashboard_studio_lite.elaf_dash_settings_action
+#: model:ir.ui.menu,name:elaf_dashboard_studio_lite.menu_elaf_dash_settings
+msgid "Settings"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Share"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Share dashboards with users and groups (each sees their own numbers)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "Sharing"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Sharing with users and groups"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__show_legend
+msgid "Show Legend"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__invert_sign
+#, python-format
+msgid "Show as positive (reverse sign)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__description
+msgid "Shown as a tooltip on the item."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__sort__value_asc
+#, python-format
+msgid "Smallest first"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__sort
+#, python-format
+msgid "Sort"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "Source:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Stacked bar"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid ""
+"Stacked bar, bar + line, funnel, gauge, heatmap, scatter, radar, treemap, by"
+" country"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid ""
+"Start from the Starter board (contacts and, when installed, sales) or from "
+"an empty dashboard."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#, python-format
+msgid "Starter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Starter only"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__suffix
+#, python-format
+msgid "Suffix"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__aggregation__sum
+#, python-format
+msgid "Sum"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__palette__sunset
+msgid "Sunset"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Support:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "TV"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "TV mode"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "TV mode with auto-refresh and rotation"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "TV mode with rotation"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__target_value
+#, python-format
+msgid "Target"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.res_config_settings_view_form_elaf_dash
+msgid ""
+"Technical models (ir.*, mail internals, API keys, settings, ...) are always "
+"refused. Add more models here."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__list_columns
+msgid ""
+"Technical names of the columns of a record list, in order, separated by "
+"commas."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "The Lite edition allows"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition allows %(limit)s dashboard (archived dashboards count too)."
+" Add items to the existing dashboard, or delete it first. The Pro edition "
+"has unlimited dashboards."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition allows up to %(limit)s items in total. Remove an item "
+"first. The Pro edition has unlimited items."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid ""
+"The Lite edition allows up to 6 items. Remove an item, or compare editions."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition works with one company: %(company)s. The Pro edition "
+"supports multi-company dashboards."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "The aggregation “%s” is not allowed."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "The colour must be a hex colour such as #d6336c."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "The dashboard could not be loaded"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__date_field_id
+msgid "The dashboard's date filter applies to this field."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "The date field must be a date or date-time field."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+#, python-format
+msgid "The date filter “%s”"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid ""
+"The field “%(field)s” does not exist on “%(model)s” or you may not read it."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "The field “%(field)s” does not exist on “%(model)s”."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The field “%s” cannot be used in a filter."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "The field “%s” does not belong to the item's model."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The filter contains a value that is not allowed."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The filter contains nested values that are not allowed."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The filter has too many conditions."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The filter is nested too deeply."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid ""
+"The filter is not a valid domain: only a list of conditions with literal "
+"values is accepted, for example [(\"state\", \"=\", \"sale\")]."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The filter is too long."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The filter must be a list of conditions."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The filter uses “%s”, whose records are not available to you."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_edition.py:0
+#, python-format
+msgid "The item type “%s”"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid "The layout could not be saved."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.constraint,message:elaf_dashboard_studio_lite.constraint_elaf_dash_item_limit_range
+msgid "The limit must be between 0 and 200."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "The measure must be a number field."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid ""
+"The measure of this item is missing (the field may have been removed). "
+"Choose a measure, or use Count."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid ""
+"The model “%s” is not available for dashboards (unknown, technical or not "
+"readable by you)."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "The operator “%s” is not allowed in a filter."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid ""
+"The preview uses the dashboard's current date filter and your own access "
+"rights. Each viewer sees the figures their rights allow."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid ""
+"These records are in several currencies and the model has no company-"
+"currency amount: the total is not shown to avoid a wrong figure."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid ""
+"These records are in several currencies. Choose the company-currency measure"
+" “%s” to get one total."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "This dashboard is empty"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "This dashboard no longer exists."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "This item could not be computed. Check its settings."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "This item no longer exists."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__this_month
+#, python-format
+msgid "This month"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "This page could not be loaded"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__this_quarter
+#, python-format
+msgid "This quarter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__this_week
+#, python-format
+msgid "This week"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__this_year
+#, python-format
+msgid "This year"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Threshold alerts (e-mail, chatter, activity)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Threshold alerts by e-mail, chatter and activity"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Title"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "To"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "To-do list"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_board__default_period__today
+#, python-format
+msgid "Today"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Tooltip"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Top N"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,help:elaf_dashboard_studio_lite.field_elaf_dash_item__limit
+msgid "Top N groups or rows (max 200)."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Treemap"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Try again"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_item__item_type
+msgid "Type"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Unknown date filter: %s"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "Unknown date grouping “%s”."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Unknown item type “%s”."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Unknown operator “%s” in the filter."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Unlimited"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Unlimited dashboards and items"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_unread
+msgid "Unread Messages"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:ir.model.fields,field_description:elaf_dashboard_studio_lite.field_elaf_dash_board__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Up to %s items in total."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model:res.groups,name:elaf_dashboard_studio_lite.group_dash_user
+msgid "User"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__week
+#, python-format
+msgid "Week"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "What each edition includes, and what your dashboards do today."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+msgid "What this dashboard is for..."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#: model:ir.model.fields.selection,name:elaf_dashboard_studio_lite.selection__elaf_dash_item__granularity__year
+#, python-format
+msgid "Year"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "Yes"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "Yesterday"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "You are close to the Lite limit:"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#, python-format
+msgid "You don't have access to this data."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_board.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_item.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "You need the Dashboards / User access right."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "Your dashboards today (real data)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.js:0
+#, python-format
+msgid ""
+"Your first dashboard item is live. Every number uses each viewer's own "
+"access rights."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/editor/dash_editor.xml:0
+#, python-format
+msgid "Z→A / newest first"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "all records you may read"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "and"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "any date"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "contains"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "dashboard"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "dashboard,"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid ""
+"dashboard. A dashboard already exists (archived, or of another user); a "
+"dashboard manager can see it in Configuration > Dashboards."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "does not contain"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.elaf_dash_board_view_form
+msgid "e.g. Sales overview"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "empty"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: model_terms:ir.ui.view,arch_db:elaf_dashboard_studio_lite.res_config_settings_view_form_elaf_dash
+msgid "hr.payslip*, account.analytic.*"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is above"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is after / above"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is before / below"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is none of"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is not"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is on or after / at least"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is on or before / at most"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is one of"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "is under"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "items"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "items ("
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "items."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "items. Your items keep working and can always be edited or removed."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "left)"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "matches"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "not"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#: code:addons/elaf_dashboard_studio_lite/static/src/comparison/dash_comparison.xml:0
+#, python-format
+msgid "of"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "of target"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "or"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "records"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "set"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "vs previous period ("
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "yes"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "“%s” cannot be summed: choose a stored number field."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "“%s” is not a stored date field."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#: code:addons/elaf_dashboard_studio_lite/models/dash_engine.py:0
+#, python-format
+msgid "“%s” is not a valid field path."
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#: code:addons/elaf_dashboard_studio_lite/models/dash_ui.py:0
+#, python-format
+msgid "“Open records” with the filter in plain words"
+msgstr ""
+
+#. module: elaf_dashboard_studio_lite
+#. openerp-web
+#: code:addons/elaf_dashboard_studio_lite/static/src/board/dash_board.xml:0
+#, python-format
+msgid "🔒 Pro"
+msgstr ""
